@@ -1,0 +1,24 @@
+databases:
+  - name: techinator-db
+    databaseName: techinator
+    user: techinator
+    plan: free
+    postgresVersion: "16"
+
+services:
+  - type: web
+    name: techinator-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build -w @techinator/shared && npm run build -w @techinator/api
+    startCommand: node api/dist/index.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: techinator-db
+          property: connectionString
+      - key: WEB_ORIGIN
+        sync: false
