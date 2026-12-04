@@ -11,7 +11,7 @@ services:
     runtime: node
     plan: free
     buildCommand: npm ci && npm run build -w @techinator/shared && npm run build -w @techinator/api
-    startCommand: node api/dist/index.js
+    startCommand: node api/dist/migrate.js && node api/dist/index.js
     healthCheckPath: /health
     envVars:
       - key: NODE_ENV

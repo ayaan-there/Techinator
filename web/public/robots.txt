@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://techinator.vercel.app/sitemap.xml

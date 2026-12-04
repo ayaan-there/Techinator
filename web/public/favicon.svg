@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Techinator robot genie</title>
+  <rect width="64" height="64" rx="15" fill="#070a13"/>
+  <circle cx="32" cy="31" r="25" fill="none" stroke="#263754" stroke-width="1.5"/>
+  <path d="M32 5v6" stroke="#62f4ff" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="32" cy="5" r="3" fill="#ad7bff" stroke="#62f4ff" stroke-width="1"/>
+  <path d="M16 23c1-10 7-14 16-14s15 4 16 14l-4 4H20z" fill="#281c49" stroke="#ad7bff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M21 19c7-4 15-4 22 0" fill="none" stroke="#62f4ff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32 10l3 4-3 4-3-4z" fill="#62f4ff"/>
+  <rect x="15" y="23" width="34" height="29" rx="11" fill="#142239" stroke="#62f4ff" stroke-width="2"/>
+  <rect x="19" y="28" width="26" height="17" rx="7" fill="#070a13" stroke="#2c3d5b"/>
+  <rect x="23" y="32" width="5" height="6" rx="2.5" fill="#62f4ff"/>
+  <rect x="36" y="32" width="5" height="6" rx="2.5" fill="#62f4ff"/>
+  <path d="M27 41c3 3 7 3 10 0" fill="none" stroke="#62f4ff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M21 53h22l-3 6H24z" fill="#1d3550" stroke="#ad7bff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M25 55h14" stroke="#62f4ff" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
