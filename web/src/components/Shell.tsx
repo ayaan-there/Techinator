@@ -42,7 +42,16 @@ export default function Shell({ route, children }: ShellProps) {
   return (
     <div className="relative min-h-screen overflow-x-hidden bg-ink text-slate-100">
       <div className="circuit-backdrop pointer-events-none absolute inset-0" aria-hidden="true" />
-      <a href="#main-content" className="skip-link">Skip to main content</a>
+      <a
+        href="#main-content"
+        className="skip-link"
+        onClick={(event) => {
+          event.preventDefault();
+          mainRef.current?.focus();
+        }}
+      >
+        Skip to main content
+      </a>
 
       <header className="relative z-20 border-b border-white/[0.06] bg-ink/80 backdrop-blur-xl">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
