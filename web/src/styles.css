@@ -43,6 +43,50 @@ textarea {
   .skip-link {
     @apply absolute left-4 top-3 z-50 -translate-y-20 rounded-lg bg-cyan px-4 py-2 text-sm font-bold text-ink transition-transform focus:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white;
   }
+
+  .answer-pill {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 10px 24px rgba(3, 6, 16, 0.32);
+  }
+
+  .answer-pill:hover {
+    transform: translateY(-2px);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 14px 30px rgba(3, 6, 16, 0.42);
+  }
+}
+
+.game-stage {
+  background:
+    radial-gradient(circle at 18% 32%, rgba(98, 244, 255, 0.13), transparent 34%),
+    radial-gradient(circle at 82% 22%, rgba(173, 123, 255, 0.16), transparent 36%),
+    linear-gradient(155deg, rgba(16, 22, 39, 0.96), rgba(7, 10, 19, 0.98));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 24px 70px rgba(0, 0, 0, 0.4);
+}
+
+.game-stage-grid {
+  background-image:
+    linear-gradient(rgba(98, 244, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(173, 123, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+.question-bubble::before {
+  content: '';
+  position: absolute;
+  left: -10px;
+  top: 76px;
+  width: 20px;
+  height: 20px;
+  transform: rotate(45deg);
+  background: rgba(16, 22, 39, 0.94);
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 1023px) {
+  .question-bubble::before {
+    display: none;
+  }
 }
 
 .circuit-backdrop {

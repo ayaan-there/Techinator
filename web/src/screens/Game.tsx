@@ -153,8 +153,10 @@ export default function Game({ packId, challengeId, onHome }: GameProps) {
   const progress = Math.min(view.questionsAsked, MAX_QUESTIONS);
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
+    <div className="game-stage relative overflow-hidden rounded-[2rem] border border-cyan/15 px-4 py-5 sm:px-8 sm:py-8">
+      <div className="game-stage-grid pointer-events-none absolute inset-0" aria-hidden="true" />
+
+      <div className="relative flex flex-wrap items-center justify-between gap-3">
         <div>
           <p className="text-xs font-black uppercase tracking-[0.34em] text-cyan">{pack ? pack.name : 'Full catalog'}</p>
           <h1 className="mt-2 text-3xl font-black tracking-tight text-white sm:text-4xl">{challengeId ? 'Challenge accepted' : 'Mind reading in progress'}</h1>
@@ -168,21 +170,27 @@ export default function Game({ packId, challengeId, onHome }: GameProps) {
       </div>
 
       {challengeId && (
-        <p className="rounded-xl border border-violet/30 bg-violet/[0.06] px-4 py-3 text-sm text-violet" data-testid="challenge-banner">A friend dared you to guess their pick. Keep it in your head — the genie will do the rest.</p>
+        <p className="relative mt-4 rounded-xl border border-violet/30 bg-violet/[0.06] px-4 py-3 text-sm text-violet" data-testid="challenge-banner">A friend dared you to guess their pick. Keep it in your head — the genie will do the rest.</p>
       )}
 
-      <div className="grid gap-6 lg:grid-cols-[0.85fr_1.15fr]">
+      <div className="relative mt-6 grid gap-6 lg:grid-cols-[minmax(260px,0.82fr)_minmax(0,1.18fr)] lg:items-center lg:gap-10">
         <div className="flex flex-col items-center">
-          <motion.div key={mood} initial={reducedMotion ? false : { scale: 0.96, opacity: 0.6 }} animate={{ scale: 1, opacity: 1 }} transition={{ duration: reducedMotion ? 0 : 0.25 }} className="w-full max-w-sm">
-            <Genie mood={mood} className="w-full" />
-          </motion.div>
+          <div className="relative w-full max-w-[330px]">
+            <div className="absolute inset-x-10 top-20 h-52 rounded-full bg-cyan/20 blur-3xl" aria-hidden="true" />
+            <div className="absolute -top-3 left-1/2 z-10 -translate-x-1/2 rounded-full border border-cyan/30 bg-ink/90 px-5 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-cyan shadow-[0_0_24px_rgba(98,244,255,0.18)] backdrop-blur">
+              {view.phase === 'question' ? 'I am narrowing it down' : view.phase === 'guess' ? 'I think I have it' : 'Let me rethink'}
+            </div>
+            <motion.div key={mood} initial={reducedMotion ? false : { scale: 0.94, opacity: 0.6 }} animate={{ scale: 1, opacity: 1 }} transition={{ duration: reducedMotion ? 0 : 0.25 }} className="relative mt-7 w-full">
+              <Genie mood={mood} className="w-full drop-shadow-[0_0_32px_rgba(98,244,255,0.2)]" />
+            </motion.div>
+          </div>
           <p className="mt-1 text-center text-xs font-bold uppercase tracking-[0.2em] text-slate-500" data-testid="genie-mood">
             {mood === 'thinking' ? 'Processing clues…' : mood === 'surprised' ? 'Recalculating…' : 'Aha!'}
           </p>
           {feedback && <p role="status" className="mt-3 text-center text-sm text-violet">{feedback}</p>}
         </div>
 
-        <div>
+        <div className="min-w-0">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2 text-sm">
             <span className="font-bold text-slate-300" data-testid="question-counter">Question {Math.min(view.questionNumber, MAX_QUESTIONS)} of {MAX_QUESTIONS}</span>
             <span className="text-slate-500">{progress} answered · {view.wrongGuesses} wrong {view.wrongGuesses === 1 ? 'guess' : 'guesses'}</span>
@@ -195,44 +203,48 @@ export default function Game({ packId, challengeId, onHome }: GameProps) {
             aria-valuenow={progress}
             aria-valuetext={`${progress} of ${MAX_QUESTIONS} questions answered`}
             data-testid="progress-bar"
-            className="mb-6 h-2 w-full overflow-hidden rounded-full border border-white/10 bg-white/[0.04]"
+            className="mb-6 h-2.5 w-full overflow-hidden rounded-full border border-white/10 bg-white/[0.04]"
           >
-            <motion.div className="h-full rounded-full bg-gradient-to-r from-cyan to-violet" initial={false} animate={{ width: `${(progress / MAX_QUESTIONS) * 100}%` }} transition={{ duration: reducedMotion ? 0 : 0.3 }} />
+            <motion.div className="h-full rounded-full bg-gradient-to-r from-cyan via-sky-300 to-violet shadow-[0_0_16px_rgba(98,244,255,0.45)]" initial={false} animate={{ width: `${Math.max(4, (progress / MAX_QUESTIONS) * 100)}%` }} transition={{ duration: reducedMotion ? 0 : 0.3 }} />
           </div>
 
           {view.phase === 'question' && view.question ? (
-            <Panel className="p-6 sm:p-8" data-testid="question-panel">
-              <p className="text-xs font-black uppercase tracking-[0.28em] text-violet">Your answer</p>
-              <h2 aria-live="polite" className="mt-4 text-2xl font-bold leading-snug text-white sm:text-3xl" data-testid="question-text">{view.question.text}</h2>
-              <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-3">
-                {answerOptions.map((option) => (
-                  <button
-                    key={option.answer}
-                    type="button"
-                    onClick={() => answerQuestion(option.answer)}
-                    aria-label={option.label}
-                    data-testid={`answer-${option.answer}`}
-                    className={`flex min-h-[54px] items-center justify-between gap-2 rounded-xl border px-4 py-3 text-sm font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-ink ${option.tone}`}
-                  >
-                    <span>{option.label}</span>
-                    <Kbd>{option.keyHint}</Kbd>
-                  </button>
-                ))}
-              </div>
-              <p className="mt-6 text-xs text-slate-500">Keyboard: <Kbd>Y</Kbd> yes · <Kbd>P</Kbd> probably · <Kbd>D</Kbd> don&apos;t know · <Kbd>B</Kbd> probably not · <Kbd>N</Kbd> no</p>
-            </Panel>
+            <div className="question-bubble relative">
+              <Panel className="p-6 sm:p-8" data-testid="question-panel">
+                <p className="text-center text-[11px] font-black uppercase tracking-[0.32em] text-violet">Question {Math.min(view.questionNumber, MAX_QUESTIONS)}</p>
+                <h2 aria-live="polite" className="mt-4 min-h-[96px] text-center text-2xl font-bold leading-snug text-white sm:text-3xl" data-testid="question-text">{view.question.text}</h2>
+                <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
+                  {answerOptions.map((option) => (
+                    <button
+                      key={option.answer}
+                      type="button"
+                      onClick={() => answerQuestion(option.answer)}
+                      aria-label={option.label}
+                      data-testid={`answer-${option.answer}`}
+                      className={`answer-pill flex min-h-[62px] items-center justify-center gap-2 rounded-full px-4 py-3 text-sm font-black uppercase tracking-wide transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-ink ${option.tone}`}
+                    >
+                      <span>{option.label}</span>
+                      <Kbd>{option.keyHint}</Kbd>
+                    </button>
+                  ))}
+                </div>
+                <p className="mt-6 text-center text-xs text-slate-500">Keyboard: <Kbd>Y</Kbd> yes · <Kbd>P</Kbd> probably · <Kbd>D</Kbd> don&apos;t know · <Kbd>B</Kbd> probably not · <Kbd>N</Kbd> no</p>
+              </Panel>
+            </div>
           ) : view.phase === 'guess' && view.guess ? (
-            <Panel className="p-6 sm:p-8" data-testid="guess-panel">
-              <p className="text-xs font-black uppercase tracking-[0.28em] text-cyan">The genie&apos;s guess</p>
-              <h2 className="mt-4 text-4xl font-black tracking-tight text-white" data-testid="guess-name">{view.guess.name}</h2>
-              <p className="mt-2 text-sm text-slate-400">{view.guess.type} · {view.guess.country}</p>
-              <p className="mt-4 text-sm leading-relaxed text-slate-300">{view.guess.fact}</p>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <NeonButton onClick={() => resolveGuess(true)} data-testid="guess-yes" aria-label="Yes, that is my pick">Yes, that&apos;s it</NeonButton>
-                <NeonButton variant="secondary" onClick={() => resolveGuess(false)} data-testid="guess-no" aria-label="No, that is not my pick">No, keep going</NeonButton>
-              </div>
-              <p className="mt-5 text-xs text-slate-500">Keyboard: <Kbd>Y</Kbd> yes · <Kbd>N</Kbd> no</p>
-            </Panel>
+            <div className="question-bubble relative">
+              <Panel className="p-6 text-center sm:p-8" data-testid="guess-panel">
+                <p className="text-xs font-black uppercase tracking-[0.28em] text-cyan">The genie&apos;s guess</p>
+                <h2 className="mt-4 text-4xl font-black tracking-tight text-white sm:text-5xl" data-testid="guess-name">{view.guess.name}</h2>
+                <p className="mt-2 text-sm text-slate-400">{view.guess.type} · {view.guess.country}</p>
+                <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-slate-300">{view.guess.fact}</p>
+                <div className="mt-7 flex flex-wrap justify-center gap-3">
+                  <NeonButton onClick={() => resolveGuess(true)} data-testid="guess-yes" aria-label="Yes, that is my pick">Yes, that&apos;s it</NeonButton>
+                  <NeonButton variant="secondary" onClick={() => resolveGuess(false)} data-testid="guess-no" aria-label="No, that is not my pick">No, keep going</NeonButton>
+                </div>
+                <p className="mt-5 text-xs text-slate-500">Keyboard: <Kbd>Y</Kbd> yes · <Kbd>N</Kbd> no</p>
+              </Panel>
+            </div>
           ) : (
             <Panel className="p-6"><StatusMessage>Line dropped — start a new round.</StatusMessage></Panel>
           )}

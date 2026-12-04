@@ -42,4 +42,9 @@
 - `VITE_API_URL` is intentionally empty in Vercel for now, so browser API calls use same-origin paths and fail fast/gracefully until the Render service exists.
 - Render deployment is blocked by credentials: no process/user/machine `RENDER_API_KEY` was present, the cached Render CLI token is expired, and non-interactive `render login`/service calls returned unauthorized. The blueprint, migrations, and service code are complete and ready. This is an external credential blocker, not an application failure.
 
-Status: web deployed and smoke-tested; Render API awaits credential authorization.
+## Interface update
+
+- The game screen now follows the familiar character-stage/question-card rhythm of the reference game: large mascot on the left, speech-bubble question panel on the right, prominent segmented five-answer controls, and a clear top progress strip.
+- All artwork, colors, copy, interactions, and code remain original to Techinator; only the information layout is inspired by the reference.
+
+Status: redesigned web UI verified locally; Render API still awaits credential authorization after rechecking process/user/machine variables, cached CLI authentication, and likely public service hostnames.
