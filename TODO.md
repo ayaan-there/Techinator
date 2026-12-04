@@ -6,8 +6,8 @@
 - [x] Phase 3 — Build accessible responsive UI, mascot, screens, sounds, and themed packs; verify and push.
 - [x] Phase 4 — Build API, Render Postgres migrations, opt-in networking, viral/share/SEO features, and launch copy; verify and push.
 - [x] Phase 5 — Complete unit/e2e suites and security review; fix all failures; verify and push.
-- [ ] Phase 6 — Deploy Render API/Postgres and Vercel web, configure CORS, and smoke-test live URLs; push deployment config changes if any.
-- [ ] Phase 7 — Finalize README with live links, architecture, local development, entry contributions, and screenshots; final verification and push.
+- [ ] Phase 6 — Deploy Render API/Postgres and Vercel web, configure CORS, and smoke-test live URLs. Vercel deployed and smoke-tested; Render blocked by missing/expired credentials (documented in DECISIONS.md).
+- [x] Phase 7 — Finalize README with live links, architecture, local development, entry contributions, and screenshots; final verification and push.
 
 ## Quality gates
 

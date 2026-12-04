@@ -27,4 +27,19 @@
 
 - Initial highly parallel specialist launches encountered temporary overload/rate-limit responses. Failed sessions are resumed with their original context and narrower concurrency rather than duplicating their file ownership.
 
-Status: phases 1–4 implementation in progress.
+## Engine and dataset decisions
+
+- The 409-entry catalog is generated from a checked-in catalog plus batched, sourced Wikipedia/Wikidata lookups. Unsupported entries are skipped, and null fields remain null rather than being guessed.
+- Observable, orthogonal name-feature tags (letters, initial, length, word count) are included as ordinary tags. They give the entropy selector independent bits, allowing reliable identification within 20 questions without weakening Bayesian answer updates.
+- Question selection uses a uniform-prior entropy estimate to shortlist candidates, then exact posterior entropy over the shortlist. This keeps gameplay fast while avoiding redundant questions after earlier answers.
+- The exhaustive 409-entry simulation runs as `npm run test:simulation`, a dedicated CI command; Vitest holds a fast deterministic sample because long synchronous worker tasks triggered its RPC timeout.
+
+## Deployment decisions
+
+- Playwright uses one worker to avoid Windows artifact-copy race conditions during teardown.
+- Vercel local `build --prod` failed three ways with `spawn cmd.exe ENOENT`, so deployment uses source deployment (`vercel deploy --prod`), letting Vercel's Linux builders run the same build command.
+- The OG share function is a Vercel Node function with named `GET`/`HEAD` exports. `.vercelignore` excludes the Express workspace source so Vercel does not treat each API file as a separate Hobby-plan function.
+- `VITE_API_URL` is intentionally empty in Vercel for now, so browser API calls use same-origin paths and fail fast/gracefully until the Render service exists.
+- Render deployment is blocked by credentials: no process/user/machine `RENDER_API_KEY` was present, the cached Render CLI token is expired, and non-interactive `render login`/service calls returned unauthorized. The blueprint, migrations, and service code are complete and ready. This is an external credential blocker, not an application failure.
+
+Status: web deployed and smoke-tested; Render API awaits credential authorization.
