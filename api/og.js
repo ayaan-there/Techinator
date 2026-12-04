@@ -72,7 +72,9 @@ function Genie() {
 }
 
 function buildCard(request) {
-  const params = new URL(request.url).searchParams;
+  // Vercel's Node bridge can supply a path-only request URL, so resolve it
+  // against a stable base before reading query parameters.
+  const params = new URL(request.url, 'https://techinator.vercel.app').searchParams;
   const label = cleanLabel(params.get('name') || params.get('result'));
   const count = questionCount(params.get('questions'));
   const rawVariant = params.get('variant');
