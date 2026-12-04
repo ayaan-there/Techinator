@@ -4,7 +4,9 @@
 import { ImageResponse } from '@vercel/og';
 import type { CSSProperties } from 'react';
 
-export const config = { runtime: 'edge' } as const;
+// Deployed as a Vercel Function on the Node.js runtime. The Edge runtime's
+// dependency allowlist does not include satori/resvg, but the Node runtime
+// bundles them normally and produces the same PNG response.
 
 const WIDTH = 1200;
 const HEIGHT = 630;
