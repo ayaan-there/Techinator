@@ -117,7 +117,15 @@ function buildCard(request) {
   );
 }
 
-export default function handler(request) {
+export function GET(request) {
+  return handler(request);
+}
+
+export function HEAD(request) {
+  return handler(request);
+}
+
+function handler(request) {
   if (request.method === 'HEAD') {
     return new Response(null, {
       status: 200,
