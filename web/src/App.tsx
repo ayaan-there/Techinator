@@ -1,14 +1,67 @@
+import { useCallback, useEffect, useState, type ReactNode } from 'react';
+import Shell from './components/Shell';
+import { NeonButton, Panel } from './components/ui';
+import { PreferencesProvider } from './lib/preferences';
+import { parseHash, routeToHash, type Route } from './lib/routing';
+import About from './screens/About';
+import Challenge from './screens/Challenge';
+import Game from './screens/Game';
+import Landing from './screens/Landing';
+import Leaderboard from './screens/Leaderboard';
+
+function RoutedApp() {
+  const [route, setRoute] = useState<Route>(() => parseHash(window.location.hash));
+
+  useEffect(() => {
+    const onHashChange = () => {
+      setRoute(parseHash(window.location.hash));
+      window.scrollTo(0, 0);
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  const go = useCallback((next: Route) => {
+    const hash = routeToHash(next);
+    if (window.location.hash === hash) setRoute(next);
+    else window.location.hash = hash;
+    window.scrollTo(0, 0);
+  }, []);
+
+  const home = useCallback(() => go({ name: 'landing' }), [go]);
+
+  let content: ReactNode;
+  switch (route.name) {
+    case 'play':
+      content = <Game key={`play:${route.packId ?? 'all'}`} {...(route.packId ? { packId: route.packId } : {})} onHome={home} />;
+      break;
+    case 'challenge':
+      content = <Challenge key={`challenge:${route.id}`} id={route.id} onHome={home} />;
+      break;
+    case 'leaderboard':
+      content = <Leaderboard />;
+      break;
+    case 'about':
+      content = <About />;
+      break;
+    case 'not-found':
+      content = (
+        <Panel className="mx-auto max-w-xl p-8 text-center" data-testid="not-found">
+          <h1 className="text-3xl font-black text-white">That circuit goes nowhere.</h1>
+          <p className="mt-3 text-sm text-slate-400">The page you asked for doesn&apos;t exist.</p>
+          <NeonButton className="mt-6" onClick={home}>Back home</NeonButton>
+        </Panel>
+      );
+      break;
+    case 'landing':
+    default:
+      content = <Landing />;
+      break;
+  }
+
+  return <Shell route={route}>{content}</Shell>;
+}
+
 export default function App() {
-  return (
-    <main className="grid min-h-screen place-items-center bg-ink px-6 text-white">
-      <section className="max-w-xl text-center">
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-cyan">The tech mind reader</p>
-        <h1 className="text-6xl font-black tracking-tight">Techinator</h1>
-        <p className="my-6 text-lg text-slate-300">Think of a tech person or tool. I&apos;ll read your mind.</p>
-        <button className="rounded-full bg-cyan px-8 py-3 font-bold text-ink transition hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan" type="button">
-          Play
-        </button>
-      </section>
-    </main>
-  );
+  return <PreferencesProvider><RoutedApp /></PreferencesProvider>;
 }
