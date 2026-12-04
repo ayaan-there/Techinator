@@ -1,9 +1,9 @@
 import { readFile } from 'node:fs/promises';
-import Ajv from 'ajv';
+import Ajv2020 from 'ajv/dist/2020.js';
 import schema from '../data/entry.schema.json' with { type: 'json' };
 
 const entries: unknown = JSON.parse(await readFile(new URL('../data/entries.json', import.meta.url), 'utf8'));
-const ajv = new Ajv({ allErrors: true, strict: true });
+const ajv = new Ajv2020({ allErrors: true, strict: true });
 const validate = ajv.compile(schema);
 
 if (!validate(entries)) {

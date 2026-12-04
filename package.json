@@ -16,12 +16,14 @@
     "dev": "npm run build -w @techinator/shared && concurrently -n api,web -c cyan,magenta \"npm run dev -w @techinator/api\" \"npm run dev -w @techinator/web\"",
     "build": "npm run build -w @techinator/shared && npm run build -w @techinator/api && npm run build -w @techinator/web",
     "typecheck": "npm run typecheck --workspaces --if-present",
-    "lint": "eslint . && npm run typecheck",
+    "lint": "npm run build -w @techinator/shared && eslint . && npm run typecheck",
     "test": "npm run test:unit",
     "test:unit": "vitest run",
+    "test:simulation": "tsx scripts/simulate-dataset.ts",
     "test:e2e": "playwright test",
     "validate:data": "tsx scripts/validate-data.ts",
-    "verify": "npm run lint && npm run test:unit && npm run test:e2e"
+    "build:data": "node scripts/build-dataset.mjs",
+    "verify": "npm run lint && npm run test:unit && npm run test:simulation && npm run test:e2e"
   },
   "devDependencies": {
     "@eslint/js": "^9.20.0",

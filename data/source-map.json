@@ -1,0 +1,2561 @@
+{
+  "retrievedAt": "2026-12-04T13:58:35.980Z",
+  "entries": [
+    {
+      "id": "linus-torvalds",
+      "name": "Linus Torvalds",
+      "wikipedia": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+      "wikidata": "https://www.wikidata.org/wiki/Q34253"
+    },
+    {
+      "id": "guido-van-rossum",
+      "name": "Guido van Rossum",
+      "wikipedia": "https://en.wikipedia.org/wiki/Guido_van_Rossum",
+      "wikidata": "https://www.wikidata.org/wiki/Q30942"
+    },
+    {
+      "id": "dennis-ritchie",
+      "name": "Dennis Ritchie",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dennis_Ritchie",
+      "wikidata": "https://www.wikidata.org/wiki/Q45575"
+    },
+    {
+      "id": "ken-thompson",
+      "name": "Ken Thompson",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ken_Thompson",
+      "wikidata": "https://www.wikidata.org/wiki/Q1107006"
+    },
+    {
+      "id": "bjarne-stroustrup",
+      "name": "Bjarne Stroustrup",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bjarne_Stroustrup",
+      "wikidata": "https://www.wikidata.org/wiki/Q92620"
+    },
+    {
+      "id": "james-gosling",
+      "name": "James Gosling",
+      "wikipedia": "https://en.wikipedia.org/wiki/James_Gosling",
+      "wikidata": "https://www.wikidata.org/wiki/Q92622"
+    },
+    {
+      "id": "brendan-eich",
+      "name": "Brendan Eich",
+      "wikipedia": "https://en.wikipedia.org/wiki/Brendan_Eich",
+      "wikidata": "https://www.wikidata.org/wiki/Q92648"
+    },
+    {
+      "id": "anders-hejlsberg",
+      "name": "Anders Hejlsberg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Anders_Hejlsberg",
+      "wikidata": "https://www.wikidata.org/wiki/Q316544"
+    },
+    {
+      "id": "rasmus-lerdorf",
+      "name": "Rasmus Lerdorf",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rasmus_Lerdorf",
+      "wikidata": "https://www.wikidata.org/wiki/Q92768"
+    },
+    {
+      "id": "yukihiro-matsumoto",
+      "name": "Yukihiro Matsumoto",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yukihiro_Matsumoto",
+      "wikidata": "https://www.wikidata.org/wiki/Q92748"
+    },
+    {
+      "id": "larry-wall",
+      "name": "Larry Wall",
+      "wikipedia": "https://en.wikipedia.org/wiki/Larry_Wall",
+      "wikidata": "https://www.wikidata.org/wiki/Q92597"
+    },
+    {
+      "id": "brian-kernighan",
+      "name": "Brian Kernighan",
+      "wikipedia": "https://en.wikipedia.org/wiki/Brian_Kernighan",
+      "wikidata": "https://www.wikidata.org/wiki/Q92608"
+    },
+    {
+      "id": "donald-knuth",
+      "name": "Donald Knuth",
+      "wikipedia": "https://en.wikipedia.org/wiki/Donald_Knuth",
+      "wikidata": "https://www.wikidata.org/wiki/Q17457"
+    },
+    {
+      "id": "alan-turing",
+      "name": "Alan Turing",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alan_Turing",
+      "wikidata": "https://www.wikidata.org/wiki/Q7251"
+    },
+    {
+      "id": "ada-lovelace",
+      "name": "Ada Lovelace",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+      "wikidata": "https://www.wikidata.org/wiki/Q7259"
+    },
+    {
+      "id": "grace-hopper",
+      "name": "Grace Hopper",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+      "wikidata": "https://www.wikidata.org/wiki/Q11641"
+    },
+    {
+      "id": "john-von-neumann",
+      "name": "John von Neumann",
+      "wikipedia": "https://en.wikipedia.org/wiki/John_von_Neumann",
+      "wikidata": "https://www.wikidata.org/wiki/Q17455"
+    },
+    {
+      "id": "alan-kay",
+      "name": "Alan Kay",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alan_Kay",
+      "wikidata": "https://www.wikidata.org/wiki/Q92742"
+    },
+    {
+      "id": "barbara-liskov",
+      "name": "Barbara Liskov",
+      "wikipedia": "https://en.wikipedia.org/wiki/Barbara_Liskov",
+      "wikidata": "https://www.wikidata.org/wiki/Q16080922"
+    },
+    {
+      "id": "margaret-hamilton",
+      "name": "Margaret Hamilton",
+      "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)",
+      "wikidata": "https://www.wikidata.org/wiki/Q11628"
+    },
+    {
+      "id": "tim-berners-lee",
+      "name": "Tim Berners-Lee",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+      "wikidata": "https://www.wikidata.org/wiki/Q80"
+    },
+    {
+      "id": "vint-cerf",
+      "name": "Vint Cerf",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vint_Cerf",
+      "wikidata": "https://www.wikidata.org/wiki/Q92743"
+    },
+    {
+      "id": "bob-kahn",
+      "name": "Bob Kahn",
+      "wikipedia": "https://en.wikipedia.org/wiki/Robert_Kahn_(computer_scientist)",
+      "wikidata": "https://www.wikidata.org/wiki/Q62843"
+    },
+    {
+      "id": "radia-perlman",
+      "name": "Radia Perlman",
+      "wikipedia": "https://en.wikipedia.org/wiki/Radia_Perlman",
+      "wikidata": "https://www.wikidata.org/wiki/Q7558"
+    },
+    {
+      "id": "katherine-johnson",
+      "name": "Katherine Johnson",
+      "wikipedia": "https://en.wikipedia.org/wiki/Katherine_Johnson",
+      "wikidata": "https://www.wikidata.org/wiki/Q11740"
+    },
+    {
+      "id": "annie-easley",
+      "name": "Annie Easley",
+      "wikipedia": "https://en.wikipedia.org/wiki/Annie_Easley",
+      "wikidata": "https://www.wikidata.org/wiki/Q11586"
+    },
+    {
+      "id": "hedy-lamarr",
+      "name": "Hedy Lamarr",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hedy_Lamarr",
+      "wikidata": "https://www.wikidata.org/wiki/Q49034"
+    },
+    {
+      "id": "john-backus",
+      "name": "John Backus",
+      "wikipedia": "https://en.wikipedia.org/wiki/John_Backus",
+      "wikidata": "https://www.wikidata.org/wiki/Q92746"
+    },
+    {
+      "id": "niklaus-wirth",
+      "name": "Niklaus Wirth",
+      "wikipedia": "https://en.wikipedia.org/wiki/Niklaus_Wirth",
+      "wikidata": "https://www.wikidata.org/wiki/Q92604"
+    },
+    {
+      "id": "edsger-dijkstra",
+      "name": "Edsger Dijkstra",
+      "wikipedia": "https://en.wikipedia.org/wiki/Edsger_W._Dijkstra",
+      "wikidata": "https://www.wikidata.org/wiki/Q8556"
+    },
+    {
+      "id": "tony-hoare",
+      "name": "Tony Hoare",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tony_Hoare",
+      "wikidata": "https://www.wikidata.org/wiki/Q92602"
+    },
+    {
+      "id": "robin-milner",
+      "name": "Robin Milner",
+      "wikipedia": "https://en.wikipedia.org/wiki/Robin_Milner",
+      "wikidata": "https://www.wikidata.org/wiki/Q92643"
+    },
+    {
+      "id": "john-mccarthy",
+      "name": "John McCarthy",
+      "wikipedia": "https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)",
+      "wikidata": "https://www.wikidata.org/wiki/Q92739"
+    },
+    {
+      "id": "marvin-minsky",
+      "name": "Marvin Minsky",
+      "wikipedia": "https://en.wikipedia.org/wiki/Marvin_Minsky",
+      "wikidata": "https://www.wikidata.org/wiki/Q204815"
+    },
+    {
+      "id": "geoffrey-hinton",
+      "name": "Geoffrey Hinton",
+      "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+      "wikidata": "https://www.wikidata.org/wiki/Q92894"
+    },
+    {
+      "id": "yoshua-bengio",
+      "name": "Yoshua Bengio",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yoshua_Bengio",
+      "wikidata": "https://www.wikidata.org/wiki/Q3572699"
+    },
+    {
+      "id": "yann-lecun",
+      "name": "Yann LeCun",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yann_LeCun",
+      "wikidata": "https://www.wikidata.org/wiki/Q3571662"
+    },
+    {
+      "id": "demis-hassabis",
+      "name": "Demis Hassabis",
+      "wikipedia": "https://en.wikipedia.org/wiki/Demis_Hassabis",
+      "wikidata": "https://www.wikidata.org/wiki/Q3022141"
+    },
+    {
+      "id": "andrew-ng",
+      "name": "Andrew Ng",
+      "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Ng",
+      "wikidata": "https://www.wikidata.org/wiki/Q2846695"
+    },
+    {
+      "id": "fei-fei-li",
+      "name": "Fei-Fei Li",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fei-Fei_Li",
+      "wikidata": "https://www.wikidata.org/wiki/Q18686107"
+    },
+    {
+      "id": "ian-goodfellow",
+      "name": "Ian Goodfellow",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ian_Goodfellow",
+      "wikidata": "https://www.wikidata.org/wiki/Q26703063"
+    },
+    {
+      "id": "andrej-karpathy",
+      "name": "Andrej Karpathy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Andrej_Karpathy",
+      "wikidata": "https://www.wikidata.org/wiki/Q56037405"
+    },
+    {
+      "id": "ilya-sutskever",
+      "name": "Ilya Sutskever",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ilya_Sutskever",
+      "wikidata": "https://www.wikidata.org/wiki/Q21712134"
+    },
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dario_Amodei",
+      "wikidata": "https://www.wikidata.org/wiki/Q103335665"
+    },
+    {
+      "id": "sam-altman",
+      "name": "Sam Altman",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sam_Altman",
+      "wikidata": "https://www.wikidata.org/wiki/Q7407093"
+    },
+    {
+      "id": "jensen-huang",
+      "name": "Jensen Huang",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jensen_Huang",
+      "wikidata": "https://www.wikidata.org/wiki/Q305177"
+    },
+    {
+      "id": "lisa-su",
+      "name": "Lisa Su",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lisa_Su",
+      "wikidata": "https://www.wikidata.org/wiki/Q18207172"
+    },
+    {
+      "id": "satya-nadella",
+      "name": "Satya Nadella",
+      "wikipedia": "https://en.wikipedia.org/wiki/Satya_Nadella",
+      "wikidata": "https://www.wikidata.org/wiki/Q7426870"
+    },
+    {
+      "id": "sundar-pichai",
+      "name": "Sundar Pichai",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sundar_Pichai",
+      "wikidata": "https://www.wikidata.org/wiki/Q3503829"
+    },
+    {
+      "id": "bill-gates",
+      "name": "Bill Gates",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bill_Gates",
+      "wikidata": "https://www.wikidata.org/wiki/Q5284"
+    },
+    {
+      "id": "paul-allen",
+      "name": "Paul Allen",
+      "wikipedia": "https://en.wikipedia.org/wiki/Paul_Allen",
+      "wikidata": "https://www.wikidata.org/wiki/Q162005"
+    },
+    {
+      "id": "steve-jobs",
+      "name": "Steve Jobs",
+      "wikipedia": "https://en.wikipedia.org/wiki/Steve_Jobs",
+      "wikidata": "https://www.wikidata.org/wiki/Q19837"
+    },
+    {
+      "id": "steve-wozniak",
+      "name": "Steve Wozniak",
+      "wikipedia": "https://en.wikipedia.org/wiki/Steve_Wozniak",
+      "wikidata": "https://www.wikidata.org/wiki/Q483382"
+    },
+    {
+      "id": "steve-ballmer",
+      "name": "Steve Ballmer",
+      "wikipedia": "https://en.wikipedia.org/wiki/Steve_Ballmer",
+      "wikidata": "https://www.wikidata.org/wiki/Q181162"
+    },
+    {
+      "id": "larry-page",
+      "name": "Larry Page",
+      "wikipedia": "https://en.wikipedia.org/wiki/Larry_Page",
+      "wikidata": "https://www.wikidata.org/wiki/Q4934"
+    },
+    {
+      "id": "sergey-brin",
+      "name": "Sergey Brin",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sergey_Brin",
+      "wikidata": "https://www.wikidata.org/wiki/Q92764"
+    },
+    {
+      "id": "eric-schmidt",
+      "name": "Eric Schmidt",
+      "wikipedia": "https://en.wikipedia.org/wiki/Eric_Schmidt",
+      "wikidata": "https://www.wikidata.org/wiki/Q92747"
+    },
+    {
+      "id": "mark-zuckerberg",
+      "name": "Mark Zuckerberg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mark_Zuckerberg",
+      "wikidata": "https://www.wikidata.org/wiki/Q36215"
+    },
+    {
+      "id": "sheryl-sandberg",
+      "name": "Sheryl Sandberg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sheryl_Sandberg",
+      "wikidata": "https://www.wikidata.org/wiki/Q234653"
+    },
+    {
+      "id": "jack-dorsey",
+      "name": "Jack Dorsey",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jack_Dorsey",
+      "wikidata": "https://www.wikidata.org/wiki/Q335552"
+    },
+    {
+      "id": "elon-musk",
+      "name": "Elon Musk",
+      "wikipedia": "https://en.wikipedia.org/wiki/Elon_Musk",
+      "wikidata": "https://www.wikidata.org/wiki/Q317521"
+    },
+    {
+      "id": "jeff-bezos",
+      "name": "Jeff Bezos",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+      "wikidata": "https://www.wikidata.org/wiki/Q312556"
+    },
+    {
+      "id": "andy-jassy",
+      "name": "Andy Jassy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Andy_Jassy",
+      "wikidata": "https://www.wikidata.org/wiki/Q41812531"
+    },
+    {
+      "id": "reed-hastings",
+      "name": "Reed Hastings",
+      "wikipedia": "https://en.wikipedia.org/wiki/Reed_Hastings",
+      "wikidata": "https://www.wikidata.org/wiki/Q7306657"
+    },
+    {
+      "id": "marc-benioff",
+      "name": "Marc Benioff",
+      "wikipedia": "https://en.wikipedia.org/wiki/Marc_Benioff",
+      "wikidata": "https://www.wikidata.org/wiki/Q1521908"
+    },
+    {
+      "id": "larry-ellison",
+      "name": "Larry Ellison",
+      "wikipedia": "https://en.wikipedia.org/wiki/Larry_Ellison",
+      "wikidata": "https://www.wikidata.org/wiki/Q92759"
+    },
+    {
+      "id": "michael-dell",
+      "name": "Michael Dell",
+      "wikipedia": "https://en.wikipedia.org/wiki/Michael_Dell",
+      "wikidata": "https://www.wikidata.org/wiki/Q218630"
+    },
+    {
+      "id": "jack-ma",
+      "name": "Jack Ma",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jack_Ma",
+      "wikidata": "https://www.wikidata.org/wiki/Q1137062"
+    },
+    {
+      "id": "pony-ma",
+      "name": "Pony Ma",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pony_Ma",
+      "wikidata": "https://www.wikidata.org/wiki/Q1739008"
+    },
+    {
+      "id": "masayoshi-son",
+      "name": "Masayoshi Son",
+      "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+      "wikidata": "https://www.wikidata.org/wiki/Q717038"
+    },
+    {
+      "id": "daniel-ek",
+      "name": "Daniel Ek",
+      "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Ek",
+      "wikidata": "https://www.wikidata.org/wiki/Q901670"
+    },
+    {
+      "id": "drew-houston",
+      "name": "Drew Houston",
+      "wikipedia": "https://en.wikipedia.org/wiki/Drew_Houston",
+      "wikidata": "https://www.wikidata.org/wiki/Q5307199"
+    },
+    {
+      "id": "brian-chesky",
+      "name": "Brian Chesky",
+      "wikipedia": "https://en.wikipedia.org/wiki/Brian_Chesky",
+      "wikidata": "https://www.wikidata.org/wiki/Q4963341"
+    },
+    {
+      "id": "travis-kalanick",
+      "name": "Travis Kalanick",
+      "wikipedia": "https://en.wikipedia.org/wiki/Travis_Kalanick",
+      "wikidata": "https://www.wikidata.org/wiki/Q7836291"
+    },
+    {
+      "id": "dara-khosrowshahi",
+      "name": "Dara Khosrowshahi",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dara_Khosrowshahi",
+      "wikidata": "https://www.wikidata.org/wiki/Q5221979"
+    },
+    {
+      "id": "patrick-collison",
+      "name": "Patrick Collison",
+      "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Collison",
+      "wikidata": "https://www.wikidata.org/wiki/Q7146257"
+    },
+    {
+      "id": "john-collison",
+      "name": "John Collison",
+      "wikipedia": "https://en.wikipedia.org/wiki/John_Collison",
+      "wikidata": "https://www.wikidata.org/wiki/Q16233063"
+    },
+    {
+      "id": "brian-armstrong",
+      "name": "Brian Armstrong",
+      "wikipedia": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)",
+      "wikidata": "https://www.wikidata.org/wiki/Q64705310"
+    },
+    {
+      "id": "vitalik-buterin",
+      "name": "Vitalik Buterin",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vitalik_Buterin",
+      "wikidata": "https://www.wikidata.org/wiki/Q16197959"
+    },
+    {
+      "id": "evan-spiegel",
+      "name": "Evan Spiegel",
+      "wikipedia": "https://en.wikipedia.org/wiki/Evan_Spiegel",
+      "wikidata": "https://www.wikidata.org/wiki/Q15439301"
+    },
+    {
+      "id": "susan-wojcicki",
+      "name": "Susan Wojcicki",
+      "wikipedia": "https://en.wikipedia.org/wiki/Susan_Wojcicki",
+      "wikidata": "https://www.wikidata.org/wiki/Q55183"
+    },
+    {
+      "id": "jawed-karim",
+      "name": "Jawed Karim",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jawed_Karim",
+      "wikidata": "https://www.wikidata.org/wiki/Q76694"
+    },
+    {
+      "id": "chad-hurley",
+      "name": "Chad Hurley",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chad_Hurley",
+      "wikidata": "https://www.wikidata.org/wiki/Q370299"
+    },
+    {
+      "id": "steve-chen",
+      "name": "Steve Chen",
+      "wikipedia": "https://en.wikipedia.org/wiki/Steve_Chen",
+      "wikidata": "https://www.wikidata.org/wiki/Q379396"
+    },
+    {
+      "id": "kevin-systrom",
+      "name": "Kevin Systrom",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kevin_Systrom",
+      "wikidata": "https://www.wikidata.org/wiki/Q10314243"
+    },
+    {
+      "id": "mike-krieger",
+      "name": "Mike Krieger",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mike_Krieger",
+      "wikidata": "https://www.wikidata.org/wiki/Q10329947"
+    },
+    {
+      "id": "jan-koum",
+      "name": "Jan Koum",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jan_Koum",
+      "wikidata": "https://www.wikidata.org/wiki/Q15737800"
+    },
+    {
+      "id": "brian-acton",
+      "name": "Brian Acton",
+      "wikipedia": "https://en.wikipedia.org/wiki/Brian_Acton",
+      "wikidata": "https://www.wikidata.org/wiki/Q15778935"
+    },
+    {
+      "id": "pavel-durov",
+      "name": "Pavel Durov",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pavel_Durov",
+      "wikidata": "https://www.wikidata.org/wiki/Q149067"
+    },
+    {
+      "id": "palmer-luckey",
+      "name": "Palmer Luckey",
+      "wikipedia": "https://en.wikipedia.org/wiki/Palmer_Luckey",
+      "wikidata": "https://www.wikidata.org/wiki/Q16269109"
+    },
+    {
+      "id": "gabe-newell",
+      "name": "Gabe Newell",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gabe_Newell",
+      "wikidata": "https://www.wikidata.org/wiki/Q347418"
+    },
+    {
+      "id": "shigeru-miyamoto",
+      "name": "Shigeru Miyamoto",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+      "wikidata": "https://www.wikidata.org/wiki/Q12382"
+    },
+    {
+      "id": "hideo-kojima",
+      "name": "Hideo Kojima",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+      "wikidata": "https://www.wikidata.org/wiki/Q315577"
+    },
+    {
+      "id": "nandan-nilekani",
+      "name": "Nandan Nilekani",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nandan_Nilekani",
+      "wikidata": "https://www.wikidata.org/wiki/Q1391255"
+    },
+    {
+      "id": "n-r-narayana-murthy",
+      "name": "N. R. Narayana Murthy",
+      "wikipedia": "https://en.wikipedia.org/wiki/N._R._Narayana_Murthy",
+      "wikidata": "https://www.wikidata.org/wiki/Q1398708"
+    },
+    {
+      "id": "s-gopalakrishnan",
+      "name": "S. Gopalakrishnan",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kris_Gopalakrishnan",
+      "wikidata": "https://www.wikidata.org/wiki/Q6437174"
+    },
+    {
+      "id": "azim-premji",
+      "name": "Azim Premji",
+      "wikipedia": "https://en.wikipedia.org/wiki/Azim_Premji",
+      "wikidata": "https://www.wikidata.org/wiki/Q380152"
+    },
+    {
+      "id": "shiv-nadar",
+      "name": "Shiv Nadar",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shiv_Nadar",
+      "wikidata": "https://www.wikidata.org/wiki/Q3522726"
+    },
+    {
+      "id": "ratan-tata",
+      "name": "Ratan Tata",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ratan_Tata",
+      "wikidata": "https://www.wikidata.org/wiki/Q333460"
+    },
+    {
+      "id": "bhavish-aggarwal",
+      "name": "Bhavish Aggarwal",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bhavish_Aggarwal",
+      "wikidata": "https://www.wikidata.org/wiki/Q22575791"
+    },
+    {
+      "id": "nithin-kamath",
+      "name": "Nithin Kamath",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nithin_Kamath",
+      "wikidata": "https://www.wikidata.org/wiki/Q70276727"
+    },
+    {
+      "id": "nikhil-kamath",
+      "name": "Nikhil Kamath",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nikhil_Kamath",
+      "wikidata": "https://www.wikidata.org/wiki/Q98115159"
+    },
+    {
+      "id": "kunal-shah",
+      "name": "Kunal Shah",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kunal_Shah",
+      "wikidata": "https://www.wikidata.org/wiki/Q129947863"
+    },
+    {
+      "id": "vijay-shekhar-sharma",
+      "name": "Vijay Shekhar Sharma",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vijay_Shekhar_Sharma",
+      "wikidata": "https://www.wikidata.org/wiki/Q23761601"
+    },
+    {
+      "id": "deepinder-goyal",
+      "name": "Deepinder Goyal",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zomato",
+      "wikidata": "https://www.wikidata.org/wiki/Q8073715"
+    },
+    {
+      "id": "byju-raveendran",
+      "name": "Byju Raveendran",
+      "wikipedia": "https://en.wikipedia.org/wiki/Byju_Raveendran",
+      "wikidata": "https://www.wikidata.org/wiki/Q59387146"
+    },
+    {
+      "id": "aman-gupta",
+      "name": "Aman Gupta",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aman_Gupta",
+      "wikidata": "https://www.wikidata.org/wiki/Q123692137"
+    },
+    {
+      "id": "peyush-bansal",
+      "name": "Peyush Bansal",
+      "wikipedia": "https://en.wikipedia.org/wiki/Peyush_Bansal",
+      "wikidata": "https://www.wikidata.org/wiki/Q22958497"
+    },
+    {
+      "id": "falguni-nayar",
+      "name": "Falguni Nayar",
+      "wikipedia": "https://en.wikipedia.org/wiki/Falguni_Nayar",
+      "wikidata": "https://www.wikidata.org/wiki/Q107476226"
+    },
+    {
+      "id": "sridhar-vembu",
+      "name": "Sridhar Vembu",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sridhar_Vembu",
+      "wikidata": "https://www.wikidata.org/wiki/Q104864971"
+    },
+    {
+      "id": "ritesh-agarwal",
+      "name": "Ritesh Agarwal",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ritesh_Agarwal",
+      "wikidata": "https://www.wikidata.org/wiki/Q61070629"
+    },
+    {
+      "id": "sachin-bansal",
+      "name": "Sachin Bansal",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sachin_Bansal",
+      "wikidata": "https://www.wikidata.org/wiki/Q16215695"
+    },
+    {
+      "id": "kunal-bahl",
+      "name": "Kunal Bahl",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kunal_Bahl",
+      "wikidata": "https://www.wikidata.org/wiki/Q19665061"
+    },
+    {
+      "id": "ritesh-arora",
+      "name": "Ritesh Arora",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ritesh_Arora",
+      "wikidata": "https://www.wikidata.org/wiki/Q136345007"
+    },
+    {
+      "id": "bhavin-turakhia",
+      "name": "Bhavin Turakhia",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bhavin_Turakhia",
+      "wikidata": "https://www.wikidata.org/wiki/Q29018580"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "wikipedia": "https://en.wikipedia.org/wiki/C_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q15777"
+    },
+    {
+      "id": "c-plus-plus",
+      "name": "C++",
+      "wikipedia": "https://en.wikipedia.org/wiki/C%2B%2B",
+      "wikidata": "https://www.wikidata.org/wiki/Q2407"
+    },
+    {
+      "id": "c-sharp",
+      "name": "C#",
+      "wikipedia": "https://en.wikipedia.org/wiki/C-sharp",
+      "wikidata": "https://www.wikidata.org/wiki/Q1247825"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "wikipedia": "https://en.wikipedia.org/wiki/Java_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q251"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "wikipedia": "https://en.wikipedia.org/wiki/JavaScript",
+      "wikidata": "https://www.wikidata.org/wiki/Q2005"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "wikipedia": "https://en.wikipedia.org/wiki/TypeScript",
+      "wikidata": "https://www.wikidata.org/wiki/Q978185"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "wikipedia": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q28865"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q161053"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "wikipedia": "https://en.wikipedia.org/wiki/PHP",
+      "wikidata": "https://www.wikidata.org/wiki/Q59"
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "wikipedia": "https://en.wikipedia.org/wiki/Perl",
+      "wikidata": "https://www.wikidata.org/wiki/Q42478"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "wikipedia": "https://en.wikipedia.org/wiki/Go_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q37227"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rust_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q575650"
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "wikipedia": "https://en.wikipedia.org/wiki/Swift_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q17118377"
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kotlin",
+      "wikidata": "https://www.wikidata.org/wiki/Q3816639"
+    },
+    {
+      "id": "dart",
+      "name": "Dart",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dart_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q406009"
+    },
+    {
+      "id": "scala",
+      "name": "Scala",
+      "wikipedia": "https://en.wikipedia.org/wiki/Scala_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q460584"
+    },
+    {
+      "id": "haskell",
+      "name": "Haskell",
+      "wikipedia": "https://en.wikipedia.org/wiki/Haskell",
+      "wikidata": "https://www.wikidata.org/wiki/Q34010"
+    },
+    {
+      "id": "erlang",
+      "name": "Erlang",
+      "wikipedia": "https://en.wikipedia.org/wiki/Erlang_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q334879"
+    },
+    {
+      "id": "elixir",
+      "name": "Elixir",
+      "wikipedia": "https://en.wikipedia.org/wiki/Elixir_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q5362035"
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "wikipedia": "https://en.wikipedia.org/wiki/Clojure",
+      "wikidata": "https://www.wikidata.org/wiki/Q51798"
+    },
+    {
+      "id": "lua",
+      "name": "Lua",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lua",
+      "wikidata": "https://www.wikidata.org/wiki/Q207316"
+    },
+    {
+      "id": "r",
+      "name": "R",
+      "wikipedia": "https://en.wikipedia.org/wiki/R_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q206904"
+    },
+    {
+      "id": "matlab",
+      "name": "MATLAB",
+      "wikipedia": "https://en.wikipedia.org/wiki/MATLAB",
+      "wikidata": "https://www.wikidata.org/wiki/Q169478"
+    },
+    {
+      "id": "julia",
+      "name": "Julia",
+      "wikipedia": "https://en.wikipedia.org/wiki/Julia_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q2613697"
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "wikipedia": "https://en.wikipedia.org/wiki/SQL",
+      "wikidata": "https://www.wikidata.org/wiki/Q47607"
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "wikipedia": "https://en.wikipedia.org/wiki/HTML",
+      "wikidata": "https://www.wikidata.org/wiki/Q8811"
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "wikipedia": "https://en.wikipedia.org/wiki/CSS",
+      "wikidata": "https://www.wikidata.org/wiki/Q46441"
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bash_(Unix_shell)",
+      "wikidata": "https://www.wikidata.org/wiki/Q189248"
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell",
+      "wikipedia": "https://en.wikipedia.org/wiki/PowerShell",
+      "wikidata": "https://www.wikidata.org/wiki/Q840410"
+    },
+    {
+      "id": "visual-basic",
+      "name": "Visual Basic",
+      "wikipedia": "https://en.wikipedia.org/wiki/Visual_Basic_(classic)",
+      "wikidata": "https://www.wikidata.org/wiki/Q2378"
+    },
+    {
+      "id": "objective-c",
+      "name": "Objective-C",
+      "wikipedia": "https://en.wikipedia.org/wiki/Objective-C",
+      "wikidata": "https://www.wikidata.org/wiki/Q188531"
+    },
+    {
+      "id": "assembly-language",
+      "name": "Assembly language",
+      "wikipedia": "https://en.wikipedia.org/wiki/Assembly_language",
+      "wikidata": "https://www.wikidata.org/wiki/Q165436"
+    },
+    {
+      "id": "fortran",
+      "name": "Fortran",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fortran",
+      "wikidata": "https://www.wikidata.org/wiki/Q83303"
+    },
+    {
+      "id": "cobol",
+      "name": "COBOL",
+      "wikipedia": "https://en.wikipedia.org/wiki/COBOL",
+      "wikidata": "https://www.wikidata.org/wiki/Q131140"
+    },
+    {
+      "id": "lisp",
+      "name": "Lisp",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lisp_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q132874"
+    },
+    {
+      "id": "scheme",
+      "name": "Scheme",
+      "wikipedia": "https://en.wikipedia.org/wiki/Scheme_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q187560"
+    },
+    {
+      "id": "ocaml",
+      "name": "OCaml",
+      "wikipedia": "https://en.wikipedia.org/wiki/OCaml",
+      "wikidata": "https://www.wikidata.org/wiki/Q212587"
+    },
+    {
+      "id": "f-sharp",
+      "name": "F#",
+      "wikipedia": "https://en.wikipedia.org/wiki/F_Sharp_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q648619"
+    },
+    {
+      "id": "groovy",
+      "name": "Groovy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Apache_Groovy",
+      "wikidata": "https://www.wikidata.org/wiki/Q504453"
+    },
+    {
+      "id": "solidity",
+      "name": "Solidity",
+      "wikipedia": "https://en.wikipedia.org/wiki/Solidity",
+      "wikidata": "https://www.wikidata.org/wiki/Q24909565"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zig_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q51885456"
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nim_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q20080327"
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crystal_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q21921428"
+    },
+    {
+      "id": "v",
+      "name": "V",
+      "wikipedia": "https://en.wikipedia.org/wiki/V_(programming_language)",
+      "wikidata": "https://www.wikidata.org/wiki/Q61632937"
+    },
+    {
+      "id": "webassembly",
+      "name": "WebAssembly",
+      "wikipedia": "https://en.wikipedia.org/wiki/WebAssembly",
+      "wikidata": "https://www.wikidata.org/wiki/Q20155677"
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "wikipedia": "https://en.wikipedia.org/wiki/React_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q19399674"
+    },
+    {
+      "id": "angular",
+      "name": "Angular",
+      "wikipedia": "https://en.wikipedia.org/wiki/Angular_(web_framework)",
+      "wikidata": "https://www.wikidata.org/wiki/Q28925578"
+    },
+    {
+      "id": "vue-js",
+      "name": "Vue.js",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vue.js",
+      "wikidata": "https://www.wikidata.org/wiki/Q24589705"
+    },
+    {
+      "id": "svelte",
+      "name": "Svelte",
+      "wikipedia": "https://en.wikipedia.org/wiki/Svelte",
+      "wikidata": "https://www.wikidata.org/wiki/Q16863097"
+    },
+    {
+      "id": "next-js",
+      "name": "Next.js",
+      "wikipedia": "https://en.wikipedia.org/wiki/Next.js",
+      "wikidata": "https://www.wikidata.org/wiki/Q56062435"
+    },
+    {
+      "id": "nuxt",
+      "name": "Nuxt",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nuxt",
+      "wikidata": "https://www.wikidata.org/wiki/Q55641291"
+    },
+    {
+      "id": "ember-js",
+      "name": "Ember.js",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ember.js",
+      "wikidata": "https://www.wikidata.org/wiki/Q13592527"
+    },
+    {
+      "id": "backbone-js",
+      "name": "Backbone.js",
+      "wikipedia": "https://en.wikipedia.org/wiki/Backbone.js",
+      "wikidata": "https://www.wikidata.org/wiki/Q3736988"
+    },
+    {
+      "id": "jquery",
+      "name": "jQuery",
+      "wikipedia": "https://en.wikipedia.org/wiki/JQuery",
+      "wikidata": "https://www.wikidata.org/wiki/Q230036"
+    },
+    {
+      "id": "express",
+      "name": "Express",
+      "wikipedia": "https://en.wikipedia.org/wiki/Express.js",
+      "wikidata": "https://www.wikidata.org/wiki/Q16878131"
+    },
+    {
+      "id": "django",
+      "name": "Django",
+      "wikipedia": "https://en.wikipedia.org/wiki/Django_(web_framework)",
+      "wikidata": "https://www.wikidata.org/wiki/Q842014"
+    },
+    {
+      "id": "flask",
+      "name": "Flask",
+      "wikipedia": "https://en.wikipedia.org/wiki/Flask_(web_framework)",
+      "wikidata": "https://www.wikidata.org/wiki/Q289281"
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "wikipedia": "https://en.wikipedia.org/wiki/FastAPI",
+      "wikidata": "https://www.wikidata.org/wiki/Q101119404"
+    },
+    {
+      "id": "ruby-on-rails",
+      "name": "Ruby on Rails",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ruby_on_Rails",
+      "wikidata": "https://www.wikidata.org/wiki/Q190478"
+    },
+    {
+      "id": "laravel",
+      "name": "Laravel",
+      "wikipedia": "https://en.wikipedia.org/wiki/Laravel",
+      "wikidata": "https://www.wikidata.org/wiki/Q13634357"
+    },
+    {
+      "id": "symfony",
+      "name": "Symfony",
+      "wikipedia": "https://en.wikipedia.org/wiki/Symfony",
+      "wikidata": "https://www.wikidata.org/wiki/Q1322933"
+    },
+    {
+      "id": "codeigniter",
+      "name": "CodeIgniter",
+      "wikipedia": "https://en.wikipedia.org/wiki/CodeIgniter",
+      "wikidata": "https://www.wikidata.org/wiki/Q339829"
+    },
+    {
+      "id": "spring-framework",
+      "name": "Spring Framework",
+      "wikipedia": "https://en.wikipedia.org/wiki/Spring_Framework",
+      "wikidata": "https://www.wikidata.org/wiki/Q720314"
+    },
+    {
+      "id": "aspdot-net-core",
+      "name": "ASP.NET Core",
+      "wikipedia": "https://en.wikipedia.org/wiki/ASP.NET_Core",
+      "wikidata": "https://www.wikidata.org/wiki/Q17513350"
+    },
+    {
+      "id": "nestjs",
+      "name": "NestJS",
+      "wikipedia": "https://en.wikipedia.org/wiki/NestJS",
+      "wikidata": "https://www.wikidata.org/wiki/Q107015664"
+    },
+    {
+      "id": "meteor",
+      "name": "Meteor",
+      "wikipedia": "https://en.wikipedia.org/wiki/Meteor_(web_framework)",
+      "wikidata": "https://www.wikidata.org/wiki/Q14246221"
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter",
+      "wikipedia": "https://en.wikipedia.org/wiki/Flutter_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q39072787"
+    },
+    {
+      "id": "react-native",
+      "name": "React Native",
+      "wikipedia": "https://en.wikipedia.org/wiki/React_Native",
+      "wikidata": "https://www.wikidata.org/wiki/Q55774523"
+    },
+    {
+      "id": "electron",
+      "name": "Electron",
+      "wikipedia": "https://en.wikipedia.org/wiki/Electron_(software_framework)",
+      "wikidata": "https://www.wikidata.org/wiki/Q21614124"
+    },
+    {
+      "id": "qt",
+      "name": "Qt",
+      "wikipedia": "https://en.wikipedia.org/wiki/Qt_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q201904"
+    },
+    {
+      "id": "dot-net-maui",
+      "name": ".NET MAUI",
+      "wikipedia": "https://en.wikipedia.org/wiki/.NET",
+      "wikidata": "https://www.wikidata.org/wiki/Q21622213"
+    },
+    {
+      "id": "tailwind-css",
+      "name": "Tailwind CSS",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tailwind_CSS",
+      "wikidata": "https://www.wikidata.org/wiki/Q102173844"
+    },
+    {
+      "id": "bootstrap",
+      "name": "Bootstrap",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)",
+      "wikidata": "https://www.wikidata.org/wiki/Q893195"
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch",
+      "wikipedia": "https://en.wikipedia.org/wiki/PyTorch",
+      "wikidata": "https://www.wikidata.org/wiki/Q47509047"
+    },
+    {
+      "id": "tensorflow",
+      "name": "TensorFlow",
+      "wikipedia": "https://en.wikipedia.org/wiki/TensorFlow",
+      "wikidata": "https://www.wikidata.org/wiki/Q21447895"
+    },
+    {
+      "id": "keras",
+      "name": "Keras",
+      "wikipedia": "https://en.wikipedia.org/wiki/Keras",
+      "wikidata": "https://www.wikidata.org/wiki/Q28470421"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "wikipedia": "https://en.wikipedia.org/wiki/Git",
+      "wikidata": "https://www.wikidata.org/wiki/Q186055"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "wikipedia": "https://en.wikipedia.org/wiki/Docker_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q15206305"
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kubernetes",
+      "wikidata": "https://www.wikidata.org/wiki/Q22661306"
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Terraform_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q28957072"
+    },
+    {
+      "id": "ansible",
+      "name": "Ansible",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ansible_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q2852503"
+    },
+    {
+      "id": "puppet",
+      "name": "Puppet",
+      "wikipedia": "https://en.wikipedia.org/wiki/Puppet_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q2095962"
+    },
+    {
+      "id": "chef",
+      "name": "Chef",
+      "wikipedia": "https://en.wikipedia.org/wiki/Progress_Chef",
+      "wikidata": "https://www.wikidata.org/wiki/Q24479"
+    },
+    {
+      "id": "jenkins",
+      "name": "Jenkins",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jenkins_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q7491312"
+    },
+    {
+      "id": "circleci",
+      "name": "CircleCI",
+      "wikipedia": "https://en.wikipedia.org/wiki/CircleCI",
+      "wikidata": "https://www.wikidata.org/wiki/Q38922434"
+    },
+    {
+      "id": "travis-ci",
+      "name": "Travis CI",
+      "wikipedia": "https://en.wikipedia.org/wiki/Travis_CI",
+      "wikidata": "https://www.wikidata.org/wiki/Q73134"
+    },
+    {
+      "id": "grafana",
+      "name": "Grafana",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grafana",
+      "wikidata": "https://www.wikidata.org/wiki/Q43399271"
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "wikipedia": "https://en.wikipedia.org/wiki/Prometheus_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q52534999"
+    },
+    {
+      "id": "logstash",
+      "name": "Logstash",
+      "wikipedia": "https://en.wikipedia.org/wiki/Elasticsearch",
+      "wikidata": "https://www.wikidata.org/wiki/Q3050461"
+    },
+    {
+      "id": "kibana",
+      "name": "Kibana",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kibana",
+      "wikidata": "https://www.wikidata.org/wiki/Q21156460"
+    },
+    {
+      "id": "nginx",
+      "name": "NGINX",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nginx",
+      "wikidata": "https://www.wikidata.org/wiki/Q306144"
+    },
+    {
+      "id": "apache-http-server",
+      "name": "Apache HTTP Server",
+      "wikipedia": "https://en.wikipedia.org/wiki/Apache_HTTP_Server",
+      "wikidata": "https://www.wikidata.org/wiki/Q11354"
+    },
+    {
+      "id": "rabbitmq",
+      "name": "RabbitMQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/RabbitMQ",
+      "wikidata": "https://www.wikidata.org/wiki/Q2081413"
+    },
+    {
+      "id": "apache-kafka",
+      "name": "Apache Kafka",
+      "wikipedia": "https://en.wikipedia.org/wiki/Apache_Kafka",
+      "wikidata": "https://www.wikidata.org/wiki/Q16235208"
+    },
+    {
+      "id": "apache-spark",
+      "name": "Apache Spark",
+      "wikipedia": "https://en.wikipedia.org/wiki/Apache_Spark",
+      "wikidata": "https://www.wikidata.org/wiki/Q7573619"
+    },
+    {
+      "id": "apache-hadoop",
+      "name": "Apache Hadoop",
+      "wikipedia": "https://en.wikipedia.org/wiki/Apache_Hadoop",
+      "wikidata": "https://www.wikidata.org/wiki/Q29120"
+    },
+    {
+      "id": "visual-studio-code",
+      "name": "Visual Studio Code",
+      "wikipedia": "https://en.wikipedia.org/wiki/Visual_Studio_Code",
+      "wikidata": "https://www.wikidata.org/wiki/Q19841877"
+    },
+    {
+      "id": "visual-studio",
+      "name": "Visual Studio",
+      "wikipedia": "https://en.wikipedia.org/wiki/Visual_Studio",
+      "wikidata": "https://www.wikidata.org/wiki/Q134067"
+    },
+    {
+      "id": "intellij-idea",
+      "name": "IntelliJ IDEA",
+      "wikipedia": "https://en.wikipedia.org/wiki/IntelliJ_IDEA",
+      "wikidata": "https://www.wikidata.org/wiki/Q1206660"
+    },
+    {
+      "id": "pycharm",
+      "name": "PyCharm",
+      "wikipedia": "https://en.wikipedia.org/wiki/PyCharm",
+      "wikidata": "https://www.wikidata.org/wiki/Q1484375"
+    },
+    {
+      "id": "webstorm",
+      "name": "WebStorm",
+      "wikipedia": "https://en.wikipedia.org/wiki/JetBrains",
+      "wikidata": "https://www.wikidata.org/wiki/Q1688472"
+    },
+    {
+      "id": "eclipse",
+      "name": "Eclipse",
+      "wikipedia": "https://en.wikipedia.org/wiki/Eclipse_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q82268"
+    },
+    {
+      "id": "vim",
+      "name": "Vim",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vim_(text_editor)",
+      "wikidata": "https://www.wikidata.org/wiki/Q131382"
+    },
+    {
+      "id": "neovim",
+      "name": "Neovim",
+      "wikipedia": "https://en.wikipedia.org/wiki/Neovim",
+      "wikidata": "https://www.wikidata.org/wiki/Q28975246"
+    },
+    {
+      "id": "emacs",
+      "name": "Emacs",
+      "wikipedia": "https://en.wikipedia.org/wiki/GNU_Emacs",
+      "wikidata": "https://www.wikidata.org/wiki/Q1252773"
+    },
+    {
+      "id": "sublime-text",
+      "name": "Sublime Text",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sublime_Text",
+      "wikidata": "https://www.wikidata.org/wiki/Q267193"
+    },
+    {
+      "id": "atom",
+      "name": "Atom",
+      "wikipedia": "https://en.wikipedia.org/wiki/Atom_(text_editor)",
+      "wikidata": "https://www.wikidata.org/wiki/Q16766305"
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "wikipedia": "https://en.wikipedia.org/wiki/Postman,_Inc.",
+      "wikidata": "https://www.wikidata.org/wiki/Q105538901"
+    },
+    {
+      "id": "npm",
+      "name": "npm",
+      "wikipedia": "https://en.wikipedia.org/wiki/Npm",
+      "wikidata": "https://www.wikidata.org/wiki/Q7067518"
+    },
+    {
+      "id": "yarn",
+      "name": "Yarn",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yarn_(package_manager)",
+      "wikidata": "https://www.wikidata.org/wiki/Q28518314"
+    },
+    {
+      "id": "pnpm",
+      "name": "pnpm",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pnpm",
+      "wikidata": "https://www.wikidata.org/wiki/Q118939881"
+    },
+    {
+      "id": "webpack",
+      "name": "Webpack",
+      "wikipedia": "https://en.wikipedia.org/wiki/Webpack",
+      "wikidata": "https://www.wikidata.org/wiki/Q22909730"
+    },
+    {
+      "id": "vite",
+      "name": "Vite",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vite",
+      "wikidata": "https://www.wikidata.org/wiki/Q111590996"
+    },
+    {
+      "id": "esbuild",
+      "name": "esbuild",
+      "wikipedia": "https://en.wikipedia.org/wiki/Esbuild",
+      "wikidata": "https://www.wikidata.org/wiki/Q113365550"
+    },
+    {
+      "id": "babel",
+      "name": "Babel",
+      "wikipedia": "https://en.wikipedia.org/wiki/Babel_(transcompiler)",
+      "wikidata": "https://www.wikidata.org/wiki/Q55604651"
+    },
+    {
+      "id": "eslint",
+      "name": "ESLint",
+      "wikipedia": "https://en.wikipedia.org/wiki/ESLint",
+      "wikidata": "https://www.wikidata.org/wiki/Q55452824"
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "wikipedia": "https://en.wikipedia.org/wiki/Playwright_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q123162820"
+    },
+    {
+      "id": "cypress",
+      "name": "Cypress",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cypress_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q115978662"
+    },
+    {
+      "id": "selenium",
+      "name": "Selenium",
+      "wikipedia": "https://en.wikipedia.org/wiki/Selenium_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q752522"
+    },
+    {
+      "id": "puppeteer",
+      "name": "Puppeteer",
+      "wikipedia": "https://en.wikipedia.org/wiki/Puppeteer",
+      "wikidata": "https://www.wikidata.org/wiki/Q2629392"
+    },
+    {
+      "id": "node-js",
+      "name": "Node.js",
+      "wikipedia": "https://en.wikipedia.org/wiki/Node.js",
+      "wikidata": "https://www.wikidata.org/wiki/Q756100"
+    },
+    {
+      "id": "deno",
+      "name": "Deno",
+      "wikipedia": "https://en.wikipedia.org/wiki/Deno_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q65070939"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "wikipedia": "https://en.wikipedia.org/wiki/PostgreSQL",
+      "wikidata": "https://www.wikidata.org/wiki/Q192490"
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "wikipedia": "https://en.wikipedia.org/wiki/MySQL",
+      "wikidata": "https://www.wikidata.org/wiki/Q850"
+    },
+    {
+      "id": "mariadb",
+      "name": "MariaDB",
+      "wikipedia": "https://en.wikipedia.org/wiki/MariaDB",
+      "wikidata": "https://www.wikidata.org/wiki/Q787177"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "wikipedia": "https://en.wikipedia.org/wiki/MongoDB",
+      "wikidata": "https://www.wikidata.org/wiki/Q1165204"
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "wikipedia": "https://en.wikipedia.org/wiki/Redis",
+      "wikidata": "https://www.wikidata.org/wiki/Q2136322"
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "wikipedia": "https://en.wikipedia.org/wiki/SQLite",
+      "wikidata": "https://www.wikidata.org/wiki/Q319417"
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "wikipedia": "https://en.wikipedia.org/wiki/Elasticsearch",
+      "wikidata": "https://www.wikidata.org/wiki/Q3050461"
+    },
+    {
+      "id": "apache-cassandra",
+      "name": "Apache Cassandra",
+      "wikipedia": "https://en.wikipedia.org/wiki/Apache_Cassandra",
+      "wikidata": "https://www.wikidata.org/wiki/Q616639"
+    },
+    {
+      "id": "neo4j",
+      "name": "Neo4j",
+      "wikipedia": "https://en.wikipedia.org/wiki/Neo4j",
+      "wikidata": "https://www.wikidata.org/wiki/Q1628290"
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "wikipedia": "https://en.wikipedia.org/wiki/Apple_Inc.",
+      "wikidata": "https://www.wikidata.org/wiki/Q312"
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "wikipedia": "https://en.wikipedia.org/wiki/Microsoft",
+      "wikidata": "https://www.wikidata.org/wiki/Q2283"
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "wikipedia": "https://en.wikipedia.org/wiki/Google",
+      "wikidata": "https://www.wikidata.org/wiki/Q95"
+    },
+    {
+      "id": "alphabet",
+      "name": "Alphabet",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alphabet_Inc.",
+      "wikidata": "https://www.wikidata.org/wiki/Q20800404"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "wikipedia": "https://en.wikipedia.org/wiki/Amazon_(company)",
+      "wikidata": "https://www.wikidata.org/wiki/Q3884"
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "wikipedia": "https://en.wikipedia.org/wiki/Meta_Platforms",
+      "wikidata": "https://www.wikidata.org/wiki/Q380"
+    },
+    {
+      "id": "ibm",
+      "name": "IBM",
+      "wikipedia": "https://en.wikipedia.org/wiki/IBM",
+      "wikidata": "https://www.wikidata.org/wiki/Q37156"
+    },
+    {
+      "id": "intel",
+      "name": "Intel",
+      "wikipedia": "https://en.wikipedia.org/wiki/Intel",
+      "wikidata": "https://www.wikidata.org/wiki/Q248"
+    },
+    {
+      "id": "amd",
+      "name": "AMD",
+      "wikipedia": "https://en.wikipedia.org/wiki/AMD",
+      "wikidata": "https://www.wikidata.org/wiki/Q128896"
+    },
+    {
+      "id": "nvidia",
+      "name": "Nvidia",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nvidia",
+      "wikidata": "https://www.wikidata.org/wiki/Q182477"
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle",
+      "wikipedia": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+      "wikidata": "https://www.wikidata.org/wiki/Q19900"
+    },
+    {
+      "id": "sap",
+      "name": "SAP",
+      "wikipedia": "https://en.wikipedia.org/wiki/SAP",
+      "wikidata": "https://www.wikidata.org/wiki/Q552581"
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce",
+      "wikipedia": "https://en.wikipedia.org/wiki/Salesforce",
+      "wikidata": "https://www.wikidata.org/wiki/Q941127"
+    },
+    {
+      "id": "adobe",
+      "name": "Adobe",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adobe_Inc.",
+      "wikidata": "https://www.wikidata.org/wiki/Q11463"
+    },
+    {
+      "id": "cisco",
+      "name": "Cisco",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cisco",
+      "wikidata": "https://www.wikidata.org/wiki/Q173395"
+    },
+    {
+      "id": "dell-technologies",
+      "name": "Dell Technologies",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dell",
+      "wikidata": "https://www.wikidata.org/wiki/Q30873"
+    },
+    {
+      "id": "hp-inc",
+      "name": "HP Inc.",
+      "wikipedia": "https://en.wikipedia.org/wiki/HP_Inc.",
+      "wikidata": "https://www.wikidata.org/wiki/Q21404084"
+    },
+    {
+      "id": "hewlett-packard-enterprise",
+      "name": "Hewlett Packard Enterprise",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hewlett_Packard_Enterprise",
+      "wikidata": "https://www.wikidata.org/wiki/Q19923099"
+    },
+    {
+      "id": "lenovo",
+      "name": "Lenovo",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lenovo",
+      "wikidata": "https://www.wikidata.org/wiki/Q14799"
+    },
+    {
+      "id": "samsung-electronics",
+      "name": "Samsung Electronics",
+      "wikipedia": "https://en.wikipedia.org/wiki/Samsung_Electronics",
+      "wikidata": "https://www.wikidata.org/wiki/Q20718"
+    },
+    {
+      "id": "sony",
+      "name": "Sony",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sony",
+      "wikidata": "https://www.wikidata.org/wiki/Q41187"
+    },
+    {
+      "id": "tsmc",
+      "name": "TSMC",
+      "wikipedia": "https://en.wikipedia.org/wiki/TSMC",
+      "wikidata": "https://www.wikidata.org/wiki/Q713418"
+    },
+    {
+      "id": "qualcomm",
+      "name": "Qualcomm",
+      "wikipedia": "https://en.wikipedia.org/wiki/Qualcomm",
+      "wikidata": "https://www.wikidata.org/wiki/Q544847"
+    },
+    {
+      "id": "broadcom",
+      "name": "Broadcom",
+      "wikipedia": "https://en.wikipedia.org/wiki/Broadcom",
+      "wikidata": "https://www.wikidata.org/wiki/Q790060"
+    },
+    {
+      "id": "texas-instruments",
+      "name": "Texas Instruments",
+      "wikipedia": "https://en.wikipedia.org/wiki/Texas_Instruments",
+      "wikidata": "https://www.wikidata.org/wiki/Q193412"
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "wikipedia": "https://en.wikipedia.org/wiki/Netflix,_Inc.",
+      "wikidata": "https://www.wikidata.org/wiki/Q116452644"
+    },
+    {
+      "id": "uber",
+      "name": "Uber",
+      "wikipedia": "https://en.wikipedia.org/wiki/Uber",
+      "wikidata": "https://www.wikidata.org/wiki/Q780442"
+    },
+    {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "wikipedia": "https://en.wikipedia.org/wiki/Airbnb",
+      "wikidata": "https://www.wikidata.org/wiki/Q63327"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "wikipedia": "https://en.wikipedia.org/wiki/Spotify",
+      "wikidata": "https://www.wikidata.org/wiki/Q689141"
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stripe,_LLC",
+      "wikidata": "https://www.wikidata.org/wiki/Q7624104"
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "wikipedia": "https://en.wikipedia.org/wiki/PayPal",
+      "wikidata": "https://www.wikidata.org/wiki/Q483959"
+    },
+    {
+      "id": "block",
+      "name": "Block",
+      "wikipedia": "https://en.wikipedia.org/wiki/Block,_Inc.",
+      "wikidata": "https://www.wikidata.org/wiki/Q110778747"
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shopify",
+      "wikidata": "https://www.wikidata.org/wiki/Q7501150"
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "wikipedia": "https://en.wikipedia.org/wiki/Atlassian",
+      "wikidata": "https://www.wikidata.org/wiki/Q757307"
+    },
+    {
+      "id": "slack-technologies",
+      "name": "Slack Technologies",
+      "wikipedia": "https://en.wikipedia.org/wiki/Slack_Technologies",
+      "wikidata": "https://www.wikidata.org/wiki/Q7808625"
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zoom_Communications",
+      "wikidata": "https://www.wikidata.org/wiki/Q17460900"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cloudflare",
+      "wikidata": "https://www.wikidata.org/wiki/Q4778915"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "wikipedia": "https://en.wikipedia.org/wiki/OpenAI",
+      "wikidata": "https://www.wikidata.org/wiki/Q21708200"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "wikipedia": "https://en.wikipedia.org/wiki/Anthropic",
+      "wikidata": "https://www.wikidata.org/wiki/Q116758847"
+    },
+    {
+      "id": "deepmind",
+      "name": "DeepMind",
+      "wikipedia": "https://en.wikipedia.org/wiki/Google_DeepMind",
+      "wikidata": "https://www.wikidata.org/wiki/Q15733006"
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hugging_Face",
+      "wikidata": "https://www.wikidata.org/wiki/Q108943604"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "wikipedia": "https://en.wikipedia.org/wiki/GitLab_Inc.",
+      "wikidata": "https://www.wikidata.org/wiki/Q55589254"
+    },
+    {
+      "id": "red-hat",
+      "name": "Red Hat",
+      "wikipedia": "https://en.wikipedia.org/wiki/Red_Hat",
+      "wikidata": "https://www.wikidata.org/wiki/Q485593"
+    },
+    {
+      "id": "canonical",
+      "name": "Canonical",
+      "wikipedia": "https://en.wikipedia.org/wiki/Canonical_(company)",
+      "wikidata": "https://www.wikidata.org/wiki/Q39064"
+    },
+    {
+      "id": "mozilla",
+      "name": "Mozilla",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mozilla",
+      "wikidata": "https://www.wikidata.org/wiki/Q9661"
+    },
+    {
+      "id": "apache-software-foundation",
+      "name": "Apache Software Foundation",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Apache_Software_Foundation",
+      "wikidata": "https://www.wikidata.org/wiki/Q489709"
+    },
+    {
+      "id": "linux-foundation",
+      "name": "Linux Foundation",
+      "wikipedia": "https://en.wikipedia.org/wiki/Linux_Foundation",
+      "wikidata": "https://www.wikidata.org/wiki/Q858851"
+    },
+    {
+      "id": "jetbrains",
+      "name": "JetBrains",
+      "wikipedia": "https://en.wikipedia.org/wiki/JetBrains",
+      "wikidata": "https://www.wikidata.org/wiki/Q1688472"
+    },
+    {
+      "id": "valve",
+      "name": "Valve",
+      "wikipedia": "https://en.wikipedia.org/wiki/Valve_Corporation",
+      "wikidata": "https://www.wikidata.org/wiki/Q193559"
+    },
+    {
+      "id": "nintendo",
+      "name": "Nintendo",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nintendo",
+      "wikidata": "https://www.wikidata.org/wiki/Q8093"
+    },
+    {
+      "id": "tencent",
+      "name": "Tencent",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tencent",
+      "wikidata": "https://www.wikidata.org/wiki/Q860580"
+    },
+    {
+      "id": "alibaba-group",
+      "name": "Alibaba Group",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alibaba_Group",
+      "wikidata": "https://www.wikidata.org/wiki/Q1359568"
+    },
+    {
+      "id": "infosys",
+      "name": "Infosys",
+      "wikipedia": "https://en.wikipedia.org/wiki/Infosys",
+      "wikidata": "https://www.wikidata.org/wiki/Q26989"
+    },
+    {
+      "id": "tata-consultancy-services",
+      "name": "Tata Consultancy Services",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
+      "wikidata": "https://www.wikidata.org/wiki/Q13227919"
+    },
+    {
+      "id": "wipro",
+      "name": "Wipro",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wipro",
+      "wikidata": "https://www.wikidata.org/wiki/Q1364176"
+    },
+    {
+      "id": "hcltech",
+      "name": "HCLTech",
+      "wikipedia": "https://en.wikipedia.org/wiki/HCLTech",
+      "wikidata": "https://www.wikidata.org/wiki/Q5629103"
+    },
+    {
+      "id": "tech-mahindra",
+      "name": "Tech Mahindra",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tech_Mahindra",
+      "wikidata": "https://www.wikidata.org/wiki/Q1131463"
+    },
+    {
+      "id": "zoho",
+      "name": "Zoho",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+      "wikidata": "https://www.wikidata.org/wiki/Q8063247"
+    },
+    {
+      "id": "flipkart",
+      "name": "Flipkart",
+      "wikipedia": "https://en.wikipedia.org/wiki/Flipkart",
+      "wikidata": "https://www.wikidata.org/wiki/Q1381966"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ola_Consumer",
+      "wikidata": "https://www.wikidata.org/wiki/Q19059388"
+    },
+    {
+      "id": "paytm",
+      "name": "Paytm",
+      "wikipedia": "https://en.wikipedia.org/wiki/Paytm",
+      "wikidata": "https://www.wikidata.org/wiki/Q19757718"
+    },
+    {
+      "id": "zerodha",
+      "name": "Zerodha",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zerodha",
+      "wikidata": "https://www.wikidata.org/wiki/Q8069628"
+    },
+    {
+      "id": "cred",
+      "name": "CRED",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cred_(company)",
+      "wikidata": "https://www.wikidata.org/wiki/Q106455641"
+    },
+    {
+      "id": "swiggy",
+      "name": "Swiggy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Swiggy",
+      "wikidata": "https://www.wikidata.org/wiki/Q65944364"
+    },
+    {
+      "id": "zomato",
+      "name": "Zomato",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zomato",
+      "wikidata": "https://www.wikidata.org/wiki/Q8073715"
+    },
+    {
+      "id": "oyo-rooms",
+      "name": "OYO Rooms",
+      "wikipedia": "https://en.wikipedia.org/wiki/Oyo_Rooms",
+      "wikidata": "https://www.wikidata.org/wiki/Q24906315"
+    },
+    {
+      "id": "dream11",
+      "name": "Dream11",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dream11",
+      "wikidata": "https://www.wikidata.org/wiki/Q53080990"
+    },
+    {
+      "id": "freshworks",
+      "name": "Freshworks",
+      "wikipedia": "https://en.wikipedia.org/wiki/Freshworks",
+      "wikidata": "https://www.wikidata.org/wiki/Q117782453"
+    },
+    {
+      "id": "phonepe",
+      "name": "PhonePe",
+      "wikipedia": "https://en.wikipedia.org/wiki/PhonePe",
+      "wikidata": "https://www.wikidata.org/wiki/Q30324297"
+    },
+    {
+      "id": "inmobi",
+      "name": "InMobi",
+      "wikipedia": "https://en.wikipedia.org/wiki/InMobi",
+      "wikidata": "https://www.wikidata.org/wiki/Q6008783"
+    },
+    {
+      "id": "browserstack",
+      "name": "BrowserStack",
+      "wikipedia": "https://en.wikipedia.org/wiki/BrowserStack",
+      "wikidata": "https://www.wikidata.org/wiki/Q22906936"
+    },
+    {
+      "id": "zeta",
+      "name": "Zeta",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zeta_(company)",
+      "wikidata": "https://www.wikidata.org/wiki/Q48732185"
+    },
+    {
+      "id": "pine-labs",
+      "name": "Pine Labs",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pine_Labs",
+      "wikidata": "https://www.wikidata.org/wiki/Q85793348"
+    },
+    {
+      "id": "makemytrip",
+      "name": "MakeMyTrip",
+      "wikipedia": "https://en.wikipedia.org/wiki/MakeMyTrip",
+      "wikidata": "https://www.wikidata.org/wiki/Q3630923"
+    },
+    {
+      "id": "nykaa",
+      "name": "Nykaa",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nykaa",
+      "wikidata": "https://www.wikidata.org/wiki/Q22907412"
+    },
+    {
+      "id": "lenskart",
+      "name": "Lenskart",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lenskart",
+      "wikidata": "https://www.wikidata.org/wiki/Q17068753"
+    },
+    {
+      "id": "byju-s",
+      "name": "BYJU'S",
+      "wikipedia": "https://en.wikipedia.org/wiki/Byju%27s",
+      "wikidata": "https://www.wikidata.org/wiki/Q48999036"
+    },
+    {
+      "id": "redbus",
+      "name": "redBus",
+      "wikipedia": "https://en.wikipedia.org/wiki/RedBus",
+      "wikidata": "https://www.wikidata.org/wiki/Q7305523"
+    },
+    {
+      "id": "google-search",
+      "name": "Google Search",
+      "wikipedia": "https://en.wikipedia.org/wiki/Google_Search",
+      "wikidata": "https://www.wikidata.org/wiki/Q9366"
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gmail",
+      "wikidata": "https://www.wikidata.org/wiki/Q9334"
+    },
+    {
+      "id": "google-maps",
+      "name": "Google Maps",
+      "wikipedia": "https://en.wikipedia.org/wiki/Google_Maps",
+      "wikidata": "https://www.wikidata.org/wiki/Q12013"
+    },
+    {
+      "id": "google-chrome",
+      "name": "Google Chrome",
+      "wikipedia": "https://en.wikipedia.org/wiki/Google_Chrome",
+      "wikidata": "https://www.wikidata.org/wiki/Q777"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "wikipedia": "https://en.wikipedia.org/wiki/YouTube",
+      "wikidata": "https://www.wikidata.org/wiki/Q866"
+    },
+    {
+      "id": "google-drive",
+      "name": "Google Drive",
+      "wikipedia": "https://en.wikipedia.org/wiki/Google_Drive",
+      "wikidata": "https://www.wikidata.org/wiki/Q9340"
+    },
+    {
+      "id": "google-docs",
+      "name": "Google Docs",
+      "wikipedia": "https://en.wikipedia.org/wiki/Google_Docs",
+      "wikidata": "https://www.wikidata.org/wiki/Q9344"
+    },
+    {
+      "id": "google-sheets",
+      "name": "Google Sheets",
+      "wikipedia": "https://en.wikipedia.org/wiki/Google_Sheets",
+      "wikidata": "https://www.wikidata.org/wiki/Q46261310"
+    },
+    {
+      "id": "google-meet",
+      "name": "Google Meet",
+      "wikipedia": "https://en.wikipedia.org/wiki/Google_Meet",
+      "wikidata": "https://www.wikidata.org/wiki/Q56669074"
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "wikipedia": "https://en.wikipedia.org/wiki/Google_Cloud_Platform",
+      "wikidata": "https://www.wikidata.org/wiki/Q17054505"
+    },
+    {
+      "id": "firebase",
+      "name": "Firebase",
+      "wikipedia": "https://en.wikipedia.org/wiki/Firebase",
+      "wikidata": "https://www.wikidata.org/wiki/Q18150728"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "wikipedia": "https://en.wikipedia.org/wiki/Google_Gemini",
+      "wikidata": "https://www.wikidata.org/wiki/Q116698014"
+    },
+    {
+      "id": "microsoft-office",
+      "name": "Microsoft Office",
+      "wikipedia": "https://en.wikipedia.org/wiki/Microsoft_Office",
+      "wikidata": "https://www.wikidata.org/wiki/Q11255"
+    },
+    {
+      "id": "microsoft-teams",
+      "name": "Microsoft Teams",
+      "wikipedia": "https://en.wikipedia.org/wiki/Microsoft_Teams",
+      "wikidata": "https://www.wikidata.org/wiki/Q28406404"
+    },
+    {
+      "id": "microsoft-outlook",
+      "name": "Microsoft Outlook",
+      "wikipedia": "https://en.wikipedia.org/wiki/Microsoft_Outlook",
+      "wikidata": "https://www.wikidata.org/wiki/Q80911"
+    },
+    {
+      "id": "microsoft-azure",
+      "name": "Microsoft Azure",
+      "wikipedia": "https://en.wikipedia.org/wiki/Microsoft_Azure",
+      "wikidata": "https://www.wikidata.org/wiki/Q725967"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "wikipedia": "https://en.wikipedia.org/wiki/GitHub",
+      "wikidata": "https://www.wikidata.org/wiki/Q364"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "wikipedia": "https://en.wikipedia.org/wiki/GitHub_Copilot",
+      "wikidata": "https://www.wikidata.org/wiki/Q107435063"
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "wikipedia": "https://en.wikipedia.org/wiki/LinkedIn",
+      "wikidata": "https://www.wikidata.org/wiki/Q213660"
+    },
+    {
+      "id": "onedrive",
+      "name": "OneDrive",
+      "wikipedia": "https://en.wikipedia.org/wiki/OneDrive",
+      "wikidata": "https://www.wikidata.org/wiki/Q864889"
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "wikipedia": "https://en.wikipedia.org/wiki/ChatGPT",
+      "wikidata": "https://www.wikidata.org/wiki/Q115564437"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "wikipedia": "https://en.wikipedia.org/wiki/Claude_(AI)",
+      "wikidata": "https://www.wikidata.org/wiki/Q118876059"
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "wikipedia": "https://en.wikipedia.org/wiki/Midjourney",
+      "wikidata": "https://www.wikidata.org/wiki/Q113070628"
+    },
+    {
+      "id": "dall-e",
+      "name": "DALL-E",
+      "wikipedia": "https://en.wikipedia.org/wiki/DALL-E",
+      "wikidata": "https://www.wikidata.org/wiki/Q105078662"
+    },
+    {
+      "id": "stable-diffusion",
+      "name": "Stable Diffusion",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stable_Diffusion",
+      "wikidata": "https://www.wikidata.org/wiki/Q113660857"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "wikipedia": "https://en.wikipedia.org/wiki/Perplexity_AI",
+      "wikidata": "https://www.wikidata.org/wiki/Q124333951"
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "wikipedia": "https://en.wikipedia.org/wiki/WhatsApp",
+      "wikidata": "https://www.wikidata.org/wiki/Q1049511"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "wikipedia": "https://en.wikipedia.org/wiki/Instagram",
+      "wikidata": "https://www.wikidata.org/wiki/Q209330"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "wikipedia": "https://en.wikipedia.org/wiki/Facebook",
+      "wikidata": "https://www.wikidata.org/wiki/Q355"
+    },
+    {
+      "id": "facebook-messenger",
+      "name": "Facebook Messenger",
+      "wikipedia": "https://en.wikipedia.org/wiki/Facebook_Messenger",
+      "wikidata": "https://www.wikidata.org/wiki/Q116947"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "wikipedia": "https://en.wikipedia.org/wiki/Telegram_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q15616276"
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "wikipedia": "https://en.wikipedia.org/wiki/Signal_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q19718090"
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "wikipedia": "https://en.wikipedia.org/wiki/Discord",
+      "wikidata": "https://www.wikidata.org/wiki/Q22907849"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "wikipedia": "https://en.wikipedia.org/wiki/Slack_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q17130715"
+    },
+    {
+      "id": "x",
+      "name": "X",
+      "wikipedia": "https://en.wikipedia.org/wiki/X_(social_network)",
+      "wikidata": "https://www.wikidata.org/wiki/Q918"
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "wikipedia": "https://en.wikipedia.org/wiki/Reddit",
+      "wikidata": "https://www.wikidata.org/wiki/Q1136"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "wikipedia": "https://en.wikipedia.org/wiki/TikTok",
+      "wikidata": "https://www.wikidata.org/wiki/Q48938223"
+    },
+    {
+      "id": "snapchat",
+      "name": "Snapchat",
+      "wikipedia": "https://en.wikipedia.org/wiki/Snapchat",
+      "wikidata": "https://www.wikidata.org/wiki/Q333618"
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pinterest",
+      "wikidata": "https://www.wikidata.org/wiki/Q255381"
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "wikipedia": "https://en.wikipedia.org/wiki/Twitch_(service)",
+      "wikidata": "https://www.wikidata.org/wiki/Q4555537"
+    },
+    {
+      "id": "wechat",
+      "name": "WeChat",
+      "wikipedia": "https://en.wikipedia.org/wiki/WeChat",
+      "wikidata": "https://www.wikidata.org/wiki/Q283233"
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "wikipedia": "https://en.wikipedia.org/wiki/Figma",
+      "wikidata": "https://www.wikidata.org/wiki/Q96186334"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "wikipedia": "https://en.wikipedia.org/wiki/Canva",
+      "wikidata": "https://www.wikidata.org/wiki/Q23498528"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "wikipedia": "https://en.wikipedia.org/wiki/Notion_(productivity_software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q60747998"
+    },
+    {
+      "id": "trello",
+      "name": "Trello",
+      "wikipedia": "https://en.wikipedia.org/wiki/Trello",
+      "wikidata": "https://www.wikidata.org/wiki/Q7838011"
+    },
+    {
+      "id": "jira",
+      "name": "Jira",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jira_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q1359246"
+    },
+    {
+      "id": "confluence",
+      "name": "Confluence",
+      "wikipedia": "https://en.wikipedia.org/wiki/Confluence_(software)",
+      "wikidata": "https://www.wikidata.org/wiki/Q1125400"
+    },
+    {
+      "id": "asana",
+      "name": "Asana",
+      "wikipedia": "https://en.wikipedia.org/wiki/Asana,_Inc.",
+      "wikidata": "https://www.wikidata.org/wiki/Q111411592"
+    },
+    {
+      "id": "monday-com",
+      "name": "Monday.com",
+      "wikipedia": "https://en.wikipedia.org/wiki/Monday.com",
+      "wikidata": "https://www.wikidata.org/wiki/Q65073369"
+    },
+    {
+      "id": "miro",
+      "name": "Miro",
+      "wikipedia": "https://en.wikipedia.org/wiki/Miro_(collaboration_platform)",
+      "wikidata": "https://www.wikidata.org/wiki/Q94126521"
+    },
+    {
+      "id": "airtable",
+      "name": "Airtable",
+      "wikipedia": "https://en.wikipedia.org/wiki/Airtable",
+      "wikidata": "https://www.wikidata.org/wiki/Q23016614"
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dropbox",
+      "wikidata": "https://www.wikidata.org/wiki/Q142539"
+    },
+    {
+      "id": "wordpress",
+      "name": "WordPress",
+      "wikipedia": "https://en.wikipedia.org/wiki/WordPress",
+      "wikidata": "https://www.wikidata.org/wiki/Q13166"
+    },
+    {
+      "id": "woocommerce",
+      "name": "WooCommerce",
+      "wikipedia": "https://en.wikipedia.org/wiki/WooCommerce",
+      "wikidata": "https://www.wikidata.org/wiki/Q15855099"
+    },
+    {
+      "id": "amazon-web-services",
+      "name": "Amazon Web Services",
+      "wikipedia": "https://en.wikipedia.org/wiki/Amazon_Web_Services",
+      "wikidata": "https://www.wikidata.org/wiki/Q456157"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vercel",
+      "wikidata": "https://www.wikidata.org/wiki/Q56069184"
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "wikipedia": "https://en.wikipedia.org/wiki/Netlify",
+      "wikidata": "https://www.wikidata.org/wiki/Q56102498"
+    },
+    {
+      "id": "heroku",
+      "name": "Heroku",
+      "wikipedia": "https://en.wikipedia.org/wiki/Heroku",
+      "wikidata": "https://www.wikidata.org/wiki/Q2350702"
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "wikipedia": "https://en.wikipedia.org/wiki/DigitalOcean",
+      "wikidata": "https://www.wikidata.org/wiki/Q17052116"
+    },
+    {
+      "id": "icloud",
+      "name": "iCloud",
+      "wikipedia": "https://en.wikipedia.org/wiki/ICloud",
+      "wikidata": "https://www.wikidata.org/wiki/Q283469"
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "wikipedia": "https://en.wikipedia.org/wiki/Linux_kernel",
+      "wikidata": "https://www.wikidata.org/wiki/Q14579"
+    },
+    {
+      "id": "ubuntu",
+      "name": "Ubuntu",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ubuntu",
+      "wikidata": "https://www.wikidata.org/wiki/Q381"
+    },
+    {
+      "id": "debian",
+      "name": "Debian",
+      "wikipedia": "https://en.wikipedia.org/wiki/Debian",
+      "wikidata": "https://www.wikidata.org/wiki/Q7715973"
+    },
+    {
+      "id": "fedora-linux",
+      "name": "Fedora Linux",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fedora_Linux",
+      "wikidata": "https://www.wikidata.org/wiki/Q48267"
+    },
+    {
+      "id": "arch-linux",
+      "name": "Arch Linux",
+      "wikipedia": "https://en.wikipedia.org/wiki/Arch_Linux",
+      "wikidata": "https://www.wikidata.org/wiki/Q185576"
+    },
+    {
+      "id": "red-hat-enterprise-linux",
+      "name": "Red Hat Enterprise Linux",
+      "wikipedia": "https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux",
+      "wikidata": "https://www.wikidata.org/wiki/Q215273"
+    },
+    {
+      "id": "centos",
+      "name": "CentOS",
+      "wikipedia": "https://en.wikipedia.org/wiki/CentOS",
+      "wikidata": "https://www.wikidata.org/wiki/Q207542"
+    },
+    {
+      "id": "opensuse",
+      "name": "openSUSE",
+      "wikipedia": "https://en.wikipedia.org/wiki/OpenSUSE",
+      "wikidata": "https://www.wikidata.org/wiki/Q16691"
+    },
+    {
+      "id": "alpine-linux",
+      "name": "Alpine Linux",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alpine_Linux",
+      "wikidata": "https://www.wikidata.org/wiki/Q4033826"
+    },
+    {
+      "id": "kali-linux",
+      "name": "Kali Linux",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kali_Linux",
+      "wikidata": "https://www.wikidata.org/wiki/Q8364850"
+    },
+    {
+      "id": "microsoft-windows",
+      "name": "Microsoft Windows",
+      "wikipedia": "https://en.wikipedia.org/wiki/Microsoft_Windows",
+      "wikidata": "https://www.wikidata.org/wiki/Q1406"
+    },
+    {
+      "id": "windows-10",
+      "name": "Windows 10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Windows_10",
+      "wikidata": "https://www.wikidata.org/wiki/Q18168774"
+    },
+    {
+      "id": "windows-11",
+      "name": "Windows 11",
+      "wikipedia": "https://en.wikipedia.org/wiki/Windows_11",
+      "wikidata": "https://www.wikidata.org/wiki/Q107269746"
+    },
+    {
+      "id": "macos",
+      "name": "macOS",
+      "wikipedia": "https://en.wikipedia.org/wiki/MacOS",
+      "wikidata": "https://www.wikidata.org/wiki/Q14116"
+    },
+    {
+      "id": "ios",
+      "name": "iOS",
+      "wikipedia": "https://en.wikipedia.org/wiki/IOS",
+      "wikidata": "https://www.wikidata.org/wiki/Q48493"
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "wikipedia": "https://en.wikipedia.org/wiki/Android_(operating_system)",
+      "wikidata": "https://www.wikidata.org/wiki/Q94"
+    },
+    {
+      "id": "chromeos",
+      "name": "ChromeOS",
+      "wikipedia": "https://en.wikipedia.org/wiki/ChromeOS",
+      "wikidata": "https://www.wikidata.org/wiki/Q79531"
+    },
+    {
+      "id": "freebsd",
+      "name": "FreeBSD",
+      "wikipedia": "https://en.wikipedia.org/wiki/FreeBSD",
+      "wikidata": "https://www.wikidata.org/wiki/Q34236"
+    },
+    {
+      "id": "openbsd",
+      "name": "OpenBSD",
+      "wikipedia": "https://en.wikipedia.org/wiki/OpenBSD",
+      "wikidata": "https://www.wikidata.org/wiki/Q34215"
+    },
+    {
+      "id": "netbsd",
+      "name": "NetBSD",
+      "wikipedia": "https://en.wikipedia.org/wiki/NetBSD",
+      "wikidata": "https://www.wikidata.org/wiki/Q34225"
+    },
+    {
+      "id": "solaris",
+      "name": "Solaris",
+      "wikipedia": "https://en.wikipedia.org/wiki/Oracle_Solaris",
+      "wikidata": "https://www.wikidata.org/wiki/Q14646"
+    },
+    {
+      "id": "aix",
+      "name": "AIX",
+      "wikipedia": "https://en.wikipedia.org/wiki/IBM_AIX",
+      "wikidata": "https://www.wikidata.org/wiki/Q269856"
+    },
+    {
+      "id": "z-os",
+      "name": "z/OS",
+      "wikipedia": "https://en.wikipedia.org/wiki/Z/OS",
+      "wikidata": "https://www.wikidata.org/wiki/Q283705"
+    },
+    {
+      "id": "harmonyos",
+      "name": "HarmonyOS",
+      "wikipedia": "https://en.wikipedia.org/wiki/HarmonyOS",
+      "wikidata": "https://www.wikidata.org/wiki/Q63986220"
+    },
+    {
+      "id": "templeos",
+      "name": "TempleOS",
+      "wikipedia": "https://en.wikipedia.org/wiki/TempleOS",
+      "wikidata": "https://www.wikidata.org/wiki/Q19961543"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Girish Mathrubootham",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Binny Bansal",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Rohit Bansal",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Phanindra Sama",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Harshil Mathur",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Shashank Kumar",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Lalit Keshre",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Naveen Tewari",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Nakul Aggarwal",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Krish Subramanian",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Remix",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Astro",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Ionic",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Tauri",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Bulma",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Insomnia",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Rollup",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Prettier",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Jest",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Vitest",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Razorpay",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Groww",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Chargebee",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "boAt",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    },
+    {
+      "name": "Supabase",
+      "reason": "Wikipedia summary unavailable or not a standard article"
+    }
+  ]
+}

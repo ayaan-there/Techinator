@@ -13,7 +13,7 @@
       "name": { "type": "string", "minLength": 1, "maxLength": 100 },
       "type": { "enum": ["person", "tool", "language", "company", "product", "framework", "os"] },
       "aliases": { "type": "array", "maxItems": 12, "uniqueItems": true, "items": { "type": "string", "minLength": 1, "maxLength": 100 } },
-      "tags": { "type": "array", "minItems": 3, "maxItems": 40, "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 50 } },
+      "tags": { "type": "array", "minItems": 3, "maxItems": 60, "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 50 } },
       "year": { "type": ["integer", "null"], "minimum": 1800, "maximum": 2026 },
       "country": { "type": "string", "minLength": 2, "maxLength": 100 },
       "open_source": { "type": ["boolean", "null"] },
