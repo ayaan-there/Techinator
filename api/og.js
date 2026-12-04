@@ -1,6 +1,5 @@
-/* eslint-disable @typescript-eslint/no-require-imports -- Vercel Node functions are compiled as CommonJS */
-const { ImageResponse } = require('@vercel/og');
-const React = require('react');
+import { ImageResponse } from '@vercel/og';
+import React from 'react';
 
 const h = React.createElement;
 const WIDTH = 1200;
@@ -116,7 +115,7 @@ function buildCard(request) {
   );
 }
 
-module.exports = function handler(request) {
+export default function handler(request) {
   if (request.method === 'HEAD') {
     return new Response(null, {
       status: 200,
